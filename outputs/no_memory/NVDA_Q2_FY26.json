@@ -1,0 +1,85 @@
+{
+  "ticker": "NVDA",
+  "quarter": "Q2 FY2026",
+  "call_date": "2025-08-27",
+  "tldr": "NVIDIA delivered a record $46.7B quarter with Blackwell ramping, guided Q3 to $54B, and framed a $3-4T multi-year AI infrastructure opportunity while H20 China shipments remain stalled pending geopolitical resolution.",
+  "sentiment": {
+    "label": "bullish",
+    "confidence": 0.88,
+    "rationale": "Management raised Q3 guidance to $54B (±2%), cited Blackwell ramping at ~1,000 racks/week with sequential growth across all platforms, called out doubling hyperscaler CapEx to $600B, and Huang noted 'H100s sold out, H200s sold out' with 'very significant' customer forecasts for next year. Tempered slightly by unresolved H20 China licensing ($0 shipped under licenses) and Rubin execution risk.\""
+  },
+  "themes": [
+    {
+      "title": "Blackwell ramp and rack-scale transition",
+      "summary": "Blackwell hit record levels with 17% sequential growth, GB300 shipments started, and the architectural shift to NVLink 72 rack-scale computing is delivering order-of-magnitude speedups for reasoning workloads.",
+      "evidence": "'Blackwell platform reaching record levels with 17% sequential growth and GB300 production shipments beginning' and Huang describing NVLink 72 as 'extraordinarily hard' but delivering 'orders of magnitude speed up.'"
+    },
+    {
+      "title": "$3-4 trillion AI infrastructure TAM",
+      "summary": "Huang upsized the AI infrastructure opportunity to $3-4T by decade-end, with NVIDIA capturing ~35% of $50-60B per-gigawatt AI factory cost as it becomes a full infrastructure company.",
+      "evidence": "'We are at the beginning of an industrial revolution... $3-4 trillion in AI infrastructure spend by decade's end' and 'NVIDIA represents 35 plus or minus percent of ~$50-60 billion per gigawatt AI factory cost.'"
+    },
+    {
+      "title": "Reasoning/agentic AI as compute multiplier",
+      "summary": "Inference for reasoning and agentic models requires 100x-1000x more compute than single-shot models, driving sustained demand beyond training.",
+      "evidence": "Huang: computation requirements could be '100 times, a thousand times' higher than single-shot models."
+    },
+    {
+      "title": "H20 China overhang and broader China opportunity",
+      "summary": "No H20 has shipped under new licenses; $2-5B possible Q3 contribution is contingent on geopolitical resolution, while the broader China TAM is framed as $50B+ with Blackwell approval a 'real possibility.'",
+      "evidence": "'We have not shipped any H20 based on those licenses' and 'China market above $50 billion opportunity... Blackwell China approval is real possibility.'"
+    },
+    {
+      "title": "Networking as differentiated growth engine",
+      "summary": "Networking hit a record $7.3B (+98% YoY) with NVLink, InfiniBand, and Spectrum-X/XGS spanning scale-up, scale-out, and gigascale, contributing material efficiency gains in power-limited data centers.",
+      "evidence": "'Networking achieved record $7.3 billion (46% sequential, 98% year-over-year growth)' and Spectrum XGS efficiency gains worth '$1 to $20 billion' in $50B gigawatt facilities."
+    },
+    {
+      "title": "Full-stack moat vs. ASIC threat",
+      "summary": "Huang pushed back on ASIC competition by emphasizing full-stack co-design, single programming model across cloud/on-prem/edge, and longer asset utility than custom silicon.",
+      "evidence": "'Very few products go into production' among ASIC startups; accelerated computing requires 'full stack co-design' with 'much longer' lifetime usefulness."
+    },
+    {
+      "title": "Demand visibility into 2026",
+      "summary": "Strong forward visibility supported by sold-out Hopper inventory, hyperscaler CapEx doubling, and AI-native startup funding nearly doubling to $180B with 10x revenue scaling.",
+      "evidence": "'H100s sold out, H200s sold out'; 'AI-native startup funding reached $180 billion this year (versus $100 billion last year) with revenue scaling 10x from $2 billion to $20 billion.'"
+    }
+  ],
+  "analyst_comparison": {
+    "headline": "beat",
+    "details": [
+      {
+        "metric": "Total revenue",
+        "expected": "~$46B (implied by prior outlook)",
+        "actual": "$46.7B",
+        "delta": "Exceeded outlook"
+      },
+      {
+        "metric": "Q3 revenue guide",
+        "expected": "Street looking for ~$53B",
+        "actual": "$54B ±2%",
+        "delta": "Above"
+      },
+      {
+        "metric": "H20 China contribution",
+        "expected": "Analysts (Arya) probing sustainable pace",
+        "actual": "$0 shipped under licenses; $2-5B potential in Q3",
+        "delta": "Overhang remains"
+      },
+      {
+        "metric": "Gross margin guide",
+        "expected": "~73% range",
+        "actual": "73.3-73.5% ±50bp",
+        "delta": "In line/slightly favorable"
+      },
+      {
+        "metric": "Networking revenue",
+        "expected": "Strong growth expected (Rakers focus)",
+        "actual": "$7.3B record, +98% YoY",
+        "delta": "Beat"
+      }
+    ],
+    "narrative": "NVIDIA beat on the headline ($46.7B vs. outlook) and guided Q3 above consensus to $54B, with networking and gaming both setting records. Analyst questions centered on sustainability of growth into 2026, H20 China timing, ASIC competition, and Rubin transition — management addressed each constructively, though the H20 licensing situation remains an unresolved swing factor worth $2-5B in the quarter."
+  },
+  "used_memories": []
+}

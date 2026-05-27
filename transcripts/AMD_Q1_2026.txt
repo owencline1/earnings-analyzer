@@ -1,0 +1,156 @@
+# AMD Q1 2026 Earnings Call
+# Date: May 5, 2026
+# Ticker: AMD
+# Source: Motley Fool, fetched 2026-05-27
+
+# AMD Q1 2026 Earnings Call Transcript
+
+**Date:** Tuesday, May 5, 2026
+**Ticker:** AMD
+**Quarter:** Q1 2026
+
+---
+
+## PREPARED REMARKS
+
+### Lisa Su, Chair and CEO
+
+AMD delivered outstanding Q1 results driven by accelerating AI infrastructure demand across all segments. Total revenue increased 38% year-over-year to $10.3 billion, with earnings growing over 40% and free cash flow more than tripling to a record $2.6 billion.
+
+**Data Center Segment:** Revenue hit a record $5.8 billion, up 57% year-over-year. Server CPU revenue increased over 50% with sales to both cloud and enterprise customers each growing over 50%. EPYC-powered cloud instances increased nearly 50% to more than 1,600 across global providers.
+
+"Every major cloud provider expanded their EPYC footprint to support a broad range of AI workloads from general purpose compute and data processing to head nodes for accelerators."
+
+The company expects server CPU revenue to grow over 70% year-over-year in Q2, with robust growth continuing through H2 2026 and into 2027.
+
+**TAM Expansion:** Management significantly raised server CPU total addressable market projections from approximately $60 billion at the November Analyst Day to over $120 billion by 2030, representing CAGR greater than 35%.
+
+"Based on the demand signals we are seeing today and the structural increase in CPU compute requirements driven by Agentic AI, we now expect the server CPU TAM to grow at greater than 35% annually."
+
+This expansion reflects rapid scaling of inferencing and Agentic AI workloads requiring additional CPU processing for orchestration, data movement, and parallel execution.
+
+**EPYC Venice Processor:** The sixth-generation EPYC Venice processor, built on Zen 6 architecture and 2-nanometer process technology, is on track to launch later in 2026. The family includes Verano, the first EPYC CPU purpose-built for AI infrastructure.
+
+"Venice widens our competitive advantage, delivering substantially higher performance per socket and per watt versus competitive x86 offerings and more than 2x throughput per socket versus leading ARM-based AI solutions."
+
+**Data Center AI Business:** Instinct GPU revenue grew by significant double-digit percentage year-over-year. The company announced an expanded strategic partnership with Meta for up to 6 gigawatts of AMD Instinct GPUs spanning several product generations, including custom MI450 architecture-based accelerators.
+
+"Shipments are on track to begin in the second half of the year, leveraging our Helios rack-scale architecture, which integrates Instinct GPUs with EPYC Venice CPUs to deliver fully optimized high-performance AI infrastructure."
+
+MI450 lead customer forecasts now exceed initial 2027 plans, with significant ramp expected Q4 and into 2027. The company has "strong and increasing confidence in our ability to deliver tens of billions of dollars in annual Data Center AI revenue in 2027."
+
+**ROCm Software Progress:** The latest MLPerf results showed MI355X delivered strong competitive performance with leadership results in multiple categories. The company expanded day-zero support for leading open models including Google Gemma 4, Qwen, and Kimi.
+
+**Client and Gaming Segment:** Revenue increased 23% year-over-year to $3.6 billion. Client revenue grew 26% to $2.9 billion, driven by strong Ryzen processor sales and continued share gains. Commercial was a key highlight with Ryzen Pro PC sell-through increasing over 50% year-over-year.
+
+Gaming revenue increased 11% to $720 million. However, management expects second half gaming revenue to decline more than 20% compared to the first half due to higher memory and component costs.
+
+**Embedded Segment:** Revenue increased 6% to $873 million. Design wins grew double-digit year-over-year with billions in new wins.
+
+**Financial Targets:** Management expects to deliver more than $20 in earnings per share over the strategic timeframe.
+
+---
+
+## Q&A SESSION
+
+### Joshua Buchalter, TD Cowen
+
+**Q:** You've doubled the server CPU TAM very quickly since the Analyst Day. How is this inflecting so meaningfully? Can you address confidence in hitting the 50%+ share target?
+
+**Lisa Su:** "Over the last few months, as we've talked to our customers and we've seen how AI adoption is really unfolding, we're seeing significant more CPU demand from really every major cloud provider as well as enterprise customers."
+
+The company views CPUs across three categories: general purpose compute, head nodes for AI accelerators, and CPUs for Agentic AI workloads. "We feel very good about the market as well as our opportunity to grow to greater than 50% share of that market."
+
+**Q:** Are MI450/Helios upside comments referring to Meta and OpenAI upsizing, or new customers and timeline acceleration?
+
+**Lisa Su:** "We're actually seeing it above our initial plans that we had planned for 2027. And the encouraging thing is we're seeing a breadth of customers who are now very interested in deploying at significant scale MI450 series."
+
+---
+
+### Thomas O'Malley, Barclays
+
+**Q:** Server CPU grew over 50% in Q1. Did Data Center GPU actually grow sequentially?
+
+**Lisa Su:** Server business exceeded 50% year-over-year. Data Center AI was down modestly due to China transition effects between quarters. Q2 guided up sequentially with double-digit growth in both server and AI segments.
+
+"We will be ramping Helios in the second half of the year, starting with initial volume in Q3 with a significant ramp in Q4."
+
+**Q:** How concerned are you about supply constraints?
+
+**Lisa Su:** "We feel that there is tightness in the supply chain, there's certainly tightness in sort of data center build-outs, but we are confident in our ability to supply to the levels of growth that we're talking about."
+
+---
+
+### Ross Seymore, Deutsche Bank
+
+**Q:** How does AMD differentiate versus x86 and ARM competitors?
+
+**Lisa Su:** "The way to think about this, Ross, is that you're going to need a broad portfolio of CPUs, like not all CPUs are the same." AMD's Venice family spans throughput-optimized, power-optimized, cost-optimized, and AI infrastructure-optimized processors.
+
+"You shouldn't think about it as people are going to do one or the other. I think you're going to see people actually use x86 and ARM for many of the large hyperscalers."
+
+**Q:** Gross margin trends with MI450 ramping at below-corporate margins?
+
+**Jean Hu, CFO:** Multiple tailwinds support gross margin expansion: server CPU growth (over 70% expected), gaming revenue decline (reducing lower-margin segment), client mix moving upmarket, and embedded strength. "MI450 will start to ramp in Q3 and then ramp significantly in Q4. That is below corporate average."
+
+Long-term gross margin targets of 55%-58%, with Q1 making good progress.
+
+---
+
+### Timothy Arcuri, UBS
+
+**Q:** How much of server CPU growth in Q2 and H2 is units versus pricing?
+
+**Lisa Su:** "Although we were up on a year-over-year basis for both ASPs and units, it was actually much more unit driven" in Q1. "The majority of the growth is unit driven, and the ASPs are just really to help cover some of the inflationary pressures."
+
+---
+
+### Vivek Arya, Bank of America
+
+**Q:** Is Agentic CPU growth incremental or substituting GPU demand?
+
+**Lisa Su:** "The way we're thinking about is it's largely additive to the TAM. So you should think about we need all of the accelerators to run these foundational models, and then as these agents do work, they spawn more CPU tasks."
+
+CPU-to-GPU ratios are shifting from primarily 1:4 or 1:8 host node configurations to potentially 1:1 or higher with increased Agentic workloads.
+
+**Q:** Memory price increases impact?
+
+**Lisa Su:** "From a supply standpoint, we are very happy with our partnerships with the memory vendors, and we have secured enough supply to certainly meet and exceed our targets."
+
+---
+
+### Aaron Rakers, Wells Fargo
+
+**Q:** Are there structurally different ASPs for AI-optimized CPUs versus general purpose server CPUs?
+
+**Lisa Su:** "The largest portion of this is the Agentic AI, the CPUs that are serving these Agentic AI workloads in terms of the TAM increase."
+
+**Q:** Competitive positioning versus ARM server CPU introductions?
+
+**Lisa Su:** "ARM is good architecture. It has a place in the Data Center market. We view it as more point products relative to a portfolio."
+
+---
+
+### Stacy Rasgon, Bernstein Research
+
+**Q:** Why has OpEx been difficult to forecast?
+
+**Jean Hu:** "Given the tremendous market opportunities we have, we actually are investing aggressively...The investments are driving the revenue momentum."
+
+**Lisa Su:** "For the year, you should expect us to grow R&D much faster than SG&A."
+
+---
+
+## FINANCIAL SUMMARY
+
+**Q1 2026 Results:**
+- Revenue: $10.3 billion (+38% YoY)
+- Gross Margin: 55% (+170 bps YoY)
+- Operating Income: $2.5 billion (25% margin)
+- Diluted EPS: $1.37 (+43% YoY)
+- Free Cash Flow: $2.6 billion (25% of revenue)
+- Cash Position: $12.3 billion
+
+**Q2 2026 Guidance:**
+- Revenue: ~$11.2 billion ±$300 million (+46% YoY, +9% QoQ)
+- Non-GAAP Gross Margin: ~56%

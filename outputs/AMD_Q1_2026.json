@@ -1,0 +1,158 @@
+{
+  "ticker": "AMD",
+  "quarter": "Q1 2026",
+  "call_date": "2026-05-05",
+  "tldr": "AMD posted a record $10.3B quarter (+38% YoY) and doubled its 2030 server CPU TAM to >$120B on Agentic AI tailwinds, while reaffirming tens of billions in 2027 Data Center AI revenue led by the MI450/Helios ramp.",
+  "sentiment": {
+    "label": "bullish",
+    "confidence": 0.85,
+    "rationale": "Su raised the 2030 server CPU TAM from ~$60B to >$120B citing 'structural increase in CPU compute requirements driven by Agentic AI', guided Q2 revenue to ~$11.2B (+46% YoY) with a tight ±$300M range, projected server CPU +70% YoY in Q2, and said MI450 customer forecasts now 'exceed initial 2027 plans' with 'strong and increasing confidence' in tens of billions of DC AI revenue in 2027. Q1 Data Center AI was modestly down QoQ on China transition effects, but management framed it as timing, not demand.\n\nCFO Jean Hu was more measured on margins, flagging MI450 ramping 'below corporate average' in Q3/Q4, which tempers the otherwise unambiguously bullish CEO tone.\n\n[memory:seed_006_ceo_language_register]: Su's 'structural increase' language signals she believes a regime shift (Agentic AI) is underway, not a cyclical bump.\n\n[memory:learned_2026-05-27_AMD_Q1_2026_002]: The TAM doubling within ~6 months of Analyst Day is the dominant bull signal of the call.\n\n[memory:seed_008_cfo_vs_ceo_tone]: CFO's GM caution on MI450 is the main reason confidence isn't higher.\n\n[memory:seed_007_guidance_range_width]: ±$300M on $11.2B (~±2.7%) is a relatively tight range suggesting high visibility.\n\n[memory:learned_2026-05-27_NVDA_Q1_FY27_009]: Disclosure of 1,600+ EPYC cloud instances mirrors the partner-site KPI pattern used to demonstrate breadth.\n\n[memory:learned_2026-05-27_PLTR_Q1_2026_003]: Su's framing of Agentic CPU demand as 'additive to TAM' echoes the Jevons-paradox bull rebuttal to commoditization fears.\n\n[memory:learned_2026-05-27_NVDA_Q2_FY26_005]: Su uses customer breadth ('every major cloud provider', 'breadth of customers') as a diversification proof point similar to Jensen's startup-funding triad."
+  },
+  "themes": [
+    {
+      "title": "Server CPU TAM doubled to >$120B by 2030 on Agentic AI",
+      "summary": "AMD raised its 2030 server CPU TAM from ~$60B at the November Analyst Day to >$120B, implying >35% CAGR, citing Agentic AI workloads requiring additional CPU orchestration, data movement, and parallel execution. This is an unusually rapid mid-cycle TAM revision.",
+      "evidence": "\"Based on the demand signals we are seeing today and the structural increase in CPU compute requirements driven by Agentic AI, we now expect the server CPU TAM to grow at greater than 35% annually.\""
+    },
+    {
+      "title": "Data Center segment record at $5.8B, +57% YoY",
+      "summary": "Data Center revenue hit a record $5.8B, +57% YoY, with server CPU revenue up over 50% YoY and growth balanced across cloud and enterprise. EPYC-powered cloud instances rose ~50% to 1,600+. Management guided server CPU +70% YoY in Q2.",
+      "evidence": "\"Every major cloud provider expanded their EPYC footprint to support a broad range of AI workloads from general purpose compute and data processing to head nodes for accelerators.\""
+    },
+    {
+      "title": "MI450/Helios ramp tracking above plan with Meta 6GW expansion",
+      "summary": "MI450 lead customer forecasts now exceed initial 2027 plans, with Q3 initial volume and significant Q4 ramp via the Helios rack-scale architecture. Meta partnership expanded to up to 6GW of Instinct GPUs spanning multiple generations. Management expressed 'strong and increasing confidence' in tens of billions of DC AI revenue in 2027.",
+      "evidence": "\"We're actually seeing it above our initial plans that we had planned for 2027. And the encouraging thing is we're seeing a breadth of customers who are now very interested in deploying at significant scale MI450 series.\""
+    },
+    {
+      "title": "CPU:GPU host ratios shifting from 1:8 toward 1:1+",
+      "summary": "Su framed Agentic AI as additive (not substitutive) to CPU TAM, with host-node CPU:GPU ratios shifting from typical 1:4/1:8 toward 1:1 or higher as agents spawn parallel CPU tasks. This is the mechanistic basis for the TAM doubling.",
+      "evidence": "\"The way we're thinking about is it's largely additive to the TAM. So you should think about we need all of the accelerators to run these foundational models, and then as these agents do work, they spawn more CPU tasks.\""
+    },
+    {
+      "title": "CFO flags MI450 ramp as below corporate-average gross margin",
+      "summary": "Jean Hu explicitly flagged MI450 ramping below corporate-average GM in Q3 and Q4, offset by server CPU strength (+70% YoY), gaming revenue decline (lower-margin mix-down), client moving upmarket, and embedded strength. Long-term GM target remains 55%-58%.",
+      "evidence": "\"MI450 will start to ramp in Q3 and then ramp significantly in Q4. That is below corporate average.\""
+    },
+    {
+      "title": "Data Center AI down modestly QoQ on China transition",
+      "summary": "Despite the strong YoY narrative, Data Center AI revenue was down modestly sequentially due to China transition effects between quarters. Management dismissed this as timing and guided double-digit sequential growth in both server and AI in Q2.",
+      "evidence": "\"Data Center AI was down modestly due to China transition effects between quarters.\""
+    },
+    {
+      "title": "Gaming revenue to decline >20% H/H on memory/component costs",
+      "summary": "While Gaming revenue grew 11% YoY in Q1 to $720M, management expects H2 gaming revenue to decline more than 20% versus H1 due to higher memory and component costs. This was framed positively as a mix tailwind to corporate gross margin.",
+      "evidence": "\"Gaming revenue increased 11% to $720 million. However, management expects second half gaming revenue to decline more than 20% compared to the first half due to higher memory and component costs.\""
+    }
+  ],
+  "analyst_comparison": {
+    "headline": "beat",
+    "details": [
+      {
+        "metric": "Q1 Revenue",
+        "expected": "In line with prior guide (~$9.9B implied)",
+        "actual": "$10.3B (+38% YoY)",
+        "delta": "Beat"
+      },
+      {
+        "metric": "Q1 Gross Margin",
+        "expected": "~54%",
+        "actual": "55% (+170 bps YoY)",
+        "delta": "Beat by ~100 bps"
+      },
+      {
+        "metric": "Q2 Revenue Guide",
+        "expected": "Analyst focus on sequential acceleration",
+        "actual": "~$11.2B ±$300M (+46% YoY, +9% QoQ)",
+        "delta": "Above; tight ±2.7% range"
+      },
+      {
+        "metric": "Server CPU growth",
+        "expected": "Strong growth post-Analyst Day; analysts probed sustainability",
+        "actual": "+50%+ YoY Q1; +70% YoY guided Q2",
+        "delta": "Beat / acceleration"
+      },
+      {
+        "metric": "2030 Server CPU TAM",
+        "expected": "~$60B (November Analyst Day baseline)",
+        "actual": ">$120B by 2030 (>35% CAGR)",
+        "delta": "Doubled vs Analyst Day"
+      },
+      {
+        "metric": "Data Center AI QoQ",
+        "expected": "Sequential growth (analysts O'Malley directly probed)",
+        "actual": "Down modestly QoQ on China transition",
+        "delta": "Miss on sequential, beat on framing"
+      },
+      {
+        "metric": "MI450 customer demand vs 2027 plan",
+        "expected": "On plan",
+        "actual": "Above initial 2027 plans with broader customer base",
+        "delta": "Beat"
+      },
+      {
+        "metric": "Free Cash Flow",
+        "expected": "Strong",
+        "actual": "$2.6B record (25% of revenue, >3x YoY)",
+        "delta": "Beat"
+      },
+      {
+        "metric": "H2 Gaming",
+        "expected": "Stable/modest growth",
+        "actual": "Down >20% H/H on memory costs",
+        "delta": "Miss vs typical seasonality"
+      }
+    ],
+    "narrative": "AMD delivered a clear beat with revenue, gross margin, FCF, and Q2 guide all above where analysts had been triangulating, and the headline shock was the doubling of the 2030 server CPU TAM to >$120B just ~6 months after the November Analyst Day [memory:learned_2026-05-27_AMD_Q1_2026_002]. Q&A clustering was heaviest around (1) the TAM revision and Agentic-driven CPU demand (Buchalter, Arya, Rakers) and (2) MI450/Helios ramp timing and customer breadth (Buchalter, O'Malley) [memory:seed_003_qa_clustering] — these are the two topics most likely to move the stock. The Q2 guidance range of ±$300M on $11.2B (~±2.7%) is relatively tight, signaling management visibility [memory:seed_007_guidance_range_width]. Notable CFO/CEO tone divergence: Su was unambiguously bullish, while Jean Hu repeatedly anchored on MI450 ramping 'below corporate average' GM in Q3/Q4 — the CFO's caution is the more reliable near-term margin signal [memory:seed_008_cfo_vs_ceo_tone]. One subtle miss vs expectations: O'Malley directly probed whether Data Center GPU grew sequentially, and the answer was 'down modestly' on China transition effects [memory:learned_2026-05-27_AMD_Q1_2026_004] — analogous to NVDA's China carve-out dynamic; management framed it as timing, not demand. Supply commentary acknowledged tightness in 'data center build-outs' but management committed to supplying guided growth [memory:seed_009_supply_commitments]. The MI450 ramp pattern — Q3 initial volume, Q4 significant ramp, GM-dilutive but offset by CPU/gaming/client/embedded mix — looks like a repeatable Instinct generation playbook [memory:learned_2026-05-27_AMD_Q1_2026_003]."
+  },
+  "used_memories": [
+    {
+      "memory_id": "seed_003_qa_clustering",
+      "how_used": "Used Q&A clustering on TAM/Agentic CPU and MI450 ramp to elevate those as the two dominant themes."
+    },
+    {
+      "memory_id": "seed_006_ceo_language_register",
+      "how_used": "Flagged Su's 'structural increase' framing as a register signaling a regime shift, not cyclical demand."
+    },
+    {
+      "memory_id": "seed_007_guidance_range_width",
+      "how_used": "Interpreted the ±$300M on $11.2B Q2 guide (~±2.7%) as a relatively tight, high-conviction range."
+    },
+    {
+      "memory_id": "seed_008_cfo_vs_ceo_tone",
+      "how_used": "Highlighted CFO Jean Hu's below-corp-avg GM caution on MI450 as the more reliable near-term signal vs Su's bullish vision."
+    },
+    {
+      "memory_id": "seed_009_supply_commitments",
+      "how_used": "Contextualized Su's 'tightness in data center build-outs' commentary as a forward demand indicator."
+    },
+    {
+      "memory_id": "learned_2026-05-27_AMD_Q1_2026_002",
+      "how_used": "Used precedent that AMD will revise TAM mid-cycle to frame the >$120B disclosure as the headline event of the call."
+    },
+    {
+      "memory_id": "learned_2026-05-27_AMD_Q1_2026_001",
+      "how_used": "Applied the CPU:GPU host-ratio shift (1:4/1:8 to 1:1+) as the mechanistic basis for the TAM doubling theme."
+    },
+    {
+      "memory_id": "learned_2026-05-27_AMD_Q1_2026_003",
+      "how_used": "Predicted and confirmed the Q3-initial/Q4-significant/GM-dilutive MI450 ramp playbook with CPU/gaming offsets."
+    },
+    {
+      "memory_id": "learned_2026-05-27_AMD_Q1_2026_004",
+      "how_used": "Diagnosed the modest QoQ Data Center AI decline as China transition timing rather than structural demand weakness."
+    },
+    {
+      "memory_id": "learned_2026-05-27_PLTR_Q1_2026_003",
+      "how_used": "Recognized Su's 'additive to TAM' Agentic framing as the same Jevons-paradox bull rebuttal to AI commoditization concerns."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_009",
+      "how_used": "Treated the 1,600+ EPYC cloud instance count as the AMD analog to NVIDIA's emerging partner-site/sovereign KPI disclosures."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q2_FY26_005",
+      "how_used": "Read Su's 'breadth of customers' MI450 framing as the AMD version of Jensen's demand-breadth diversification narrative."
+    }
+  ]
+}

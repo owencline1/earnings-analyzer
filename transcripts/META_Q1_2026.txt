@@ -1,0 +1,120 @@
+# Meta Platforms Q1 2026 Earnings Call
+# Date: April 29, 2026
+# Ticker: META
+# Source: Motley Fool, fetched 2026-05-27
+
+# Meta (META) Q1 2026 Earnings Call Transcript
+
+**Date:** Wednesday, April 29, 2026
+**Ticker:** META
+**Quarter:** Q1 2026
+
+---
+
+## PREPARED REMARKS
+
+### Mark Elliot Zuckerberg, Chief Executive Officer
+
+Zuckerberg opened by highlighting strong performance across Meta's platforms, with 3.5 billion daily active users. He noted minor sequential declines attributed to disruptions in Iran and Russia. The CEO emphasized the launch of Muse Spark, Meta's first advanced AI model, which powers an upgraded Meta AI assistant.
+
+"We have built the strongest research team in the industry," Zuckerberg stated, outlining the company's vision for personal and business agents that would help individuals and entrepreneurs achieve their goals.
+
+He described Meta's approach to AI as distinctly focused on empowering individuals rather than replacing human capability. The company is testing early business AI versions, with weekly conversations growing tenfold since year-start.
+
+Zuckerberg announced increased infrastructure capital expenditure, primarily due to elevated component costs. He highlighted AI glasses performance, with daily users tripling year-over-year, and discussed new Ray-Ban MetaOptics designed for all-day wear.
+
+### Susan Li, Chief Financial Officer
+
+Li presented detailed financial results showing Q1 total revenue of $56.3 billion, up 33% year-over-year. Family of Apps ad revenue reached $55.0 billion, growing 33% (29% constant currency).
+
+Key metrics included:
+- Ad impressions up 19%
+- Average price per ad rose 12%
+- Operating income: $22.9 billion (41% margin)
+- Net income: $26.8 billion ($10.44 per share)
+
+Li noted a $8.03 billion tax benefit from updated Treasury guidance regarding capitalized R&D expenditures. Excluding this benefit, net income would have been $18.7 billion.
+
+She highlighted engagement improvements: "Instagram Reels time spent increased 10%; Facebook total video time rose over 8%," driven by ranking enhancements.
+
+Capital expenditures reached $19.8 billion, with free cash flow at $12.4 billion. The company ended the quarter with $81.2 billion in cash and $58.7 billion in debt.
+
+For Q2 2026, management guided revenue between $58-$61 billion, factoring approximately 2% foreign currency tailwind.
+
+---
+
+## QUESTION & ANSWER SECTION
+
+### Brian Thomas Nowak (Morgan Stanley)
+
+**Q:** Zuckerberg, what signposts indicate healthy ROIC on infrastructure investments supporting Muse and other products over 12-24 months?
+
+**Zuckerberg:** "The basic milestones I look at are: first, are we delivering quality to enable great products? Second, how is it scaling? Third, monetization and efficiency." He noted confidence in the research lab's trajectory and indicated tracking of usage, product quality, and upcoming training runs.
+
+---
+
+### Mark Elliott Shmulik (Bernstein)
+
+**Q:** How is team focus divided between model training and product launches? Any dimensionalization of 2027 CapEx returns?
+
+**Zuckerberg:** Explained the dual approach: research teams scale increasingly intelligent models while product teams build applications. He emphasized iteration between improving intelligence and scaling products.
+
+**Li:** "We are not providing 2027 CapEx guidance. We continue to underestimate compute needs even as we ramp capacity significantly," indicating ongoing dynamic planning with flexibility built in.
+
+---
+
+### Eric James Sheridan (Goldman Sachs)
+
+**Q:** How are you extending consumer engagement and commerce into agentic products? What about SMB/enterprise opportunities?
+
+**Li:** Outlined near-term focus on deepening engagement, improving ads, and helping SMBs find customers. She noted business AIs currently free for most businesses on messaging platforms but expected longer-term monetization models to develop.
+
+---
+
+### Youssef Squali (Truist Securities)
+
+**Q:** What gates additional AI glasses launches under EssilorLuxottica brands? Define success for 2026 units?
+
+**Li:** Highlighted strong demand for expanded portfolio and noted consumer appetite for display glasses. She mentioned the Ray-Ban Meta displays with neural band as encouraging progress.
+
+---
+
+### Justin Post (Bank of America)
+
+**Q:** With Muse Spark launched in ten months, what unlocks for new products? What's the product cadence over nine months?
+
+**Zuckerberg:** "We are more focused on quality than hitting a specific date." He noted the field moves quickly and teams make "meaningful progress day over day," with small groups achieving rapid innovation.
+
+---
+
+### Ross Sandler (Barclays)
+
+**Q:** How do new consumer AI applications change your agentic strategy? Will the lab focus on consumer or code-writing?
+
+**Zuckerberg:** Emphasized making polished, accessible versions of agent systems for billions of users. He outlined dual focus: personal agents for consumers and business agents for entrepreneurs, alongside the critical table-stakes work of model self-improvement.
+
+---
+
+### Ronald Victor Josey (Citigroup)
+
+**Q:** Are personal agents short-, medium-, or long-term goals? Timeline for product launches?
+
+**Zuckerberg:** Described agent work as having short-term versions but "massive upside from delivering more intelligence." He positioned agents as the product vehicle for AI capabilities throughout 2026 and beyond.
+
+---
+
+### Douglas Till Anmuth (JPMorgan)
+
+**Q:** How does scaling to Muse Spark in ads unlock engagement and monetization?
+
+**Li:** No update on Manus acquisition. Regarding ads evolution, she explained the company developed an adaptive ranking model enabling LLM-scale complexity while maintaining sub-second latency for ad serving.
+
+---
+
+### Kenneth Gawrelski (Wells Fargo)
+
+**Q:** Deeper dive into shopping with Muse Spark? Visibility into continued core business outperformance?
+
+**Zuckerberg:** Positioned shopping as one element of empowering individual aspirations, distinct from centralized AI approaches. He emphasized Meta's comprehensive stack—frontier models, agents, infrastructure—as differentiated.
+
+**Li:** Highlighted the company's ROI-based budgeting process for ads initiatives, noting robust measurement capabilities driving continued growth trajectory.

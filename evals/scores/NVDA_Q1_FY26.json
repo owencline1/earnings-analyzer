@@ -1,0 +1,89 @@
+{
+  "transcript_id": "NVDA_Q1_FY26",
+  "overall_score": 0.96,
+  "criterion_scores": [
+    {
+      "name": "Accuracy",
+      "score": 5,
+      "comment": "All numerical claims align with the transcript: $44B revenue +69% YoY, $39B DC +73%, $4.5B write-down, $2.5B unshipped, $8B Q2 hit, $45B ±2% guide, Blackwell ~70% of DC compute, networking $5B +64% QoQ, gaming $3.8B. Quoted passages appear verbatim. Ticker, quarter (Q1 FY2026), and date (2025-05-28) are correct."
+    },
+    {
+      "name": "Grounding",
+      "score": 5,
+      "comment": "Every theme has an evidence quote pulled directly from the transcript. Sentiment rationale cites specific management language ('more orders today than at GTC', '100-1,000x more tokens', four enumerated surprises). No fabricated quotes detected."
+    },
+    {
+      "name": "Specificity vs vagueness",
+      "score": 5,
+      "comment": "Themes are distinct and substantive. TL;DR captures the unique tension of the call ($10.5B cumulative China hit vs Blackwell offset) rather than generic AI commentary. Specific numbers (40x throughput, 50%→85-90% utilization, $4B value on $10B cluster) reinforce non-boilerplate framing."
+    },
+    {
+      "name": "Coverage of important topics",
+      "score": 5,
+      "comment": "Captures all material angles: Blackwell ramp, China/H20 quantification, reasoning AI structural inflection, networking acceleration with named new customers, order book depth, four enumerated surprises, and gaming surprise. A PM would not be blindsided."
+    },
+    {
+      "name": "Analyst comparison quality",
+      "score": 4,
+      "comment": "Smartly maps analyst questions (Arya/Reitzes/Curry on China, Moore/Muse on demand, Rakers on networking) to expectations and infers consensus where not explicit. Headline 'beat' is justified. Narrative goes beyond 'they beat' to identify the China-exclusion-as-pure-upside angle. Slight weakness: 'expected ~$43B' is inferred without explicit sourcing of prior guide, but the inference is reasonable."
+    }
+  ],
+  "fact_checks": [
+    {
+      "fact": "Revenue of $44B, up 69% year-over-year",
+      "covered": true,
+      "notes": "TL;DR and theme evidence."
+    },
+    {
+      "fact": "Data center revenue of $39B, up 73% YoY",
+      "covered": true,
+      "notes": "Theme 1 and analyst comparison table."
+    },
+    {
+      "fact": "H20 export control fallout: $4.5B inventory write-down and $2.5B lost H20 revenue",
+      "covered": true,
+      "notes": "Theme 2 and TL;DR cite both figures."
+    },
+    {
+      "fact": "Blackwell contributed nearly 70% of data center compute revenue",
+      "covered": true,
+      "notes": "Theme 1 with direct quote."
+    },
+    {
+      "fact": "$50 billion China market is effectively closed to US industry",
+      "covered": true,
+      "notes": "Theme 2 evidence quote, verbatim."
+    },
+    {
+      "fact": "Q2 FY26 guidance of $45B ±2% with $8B H20 revenue loss",
+      "covered": true,
+      "notes": "Captured in sentiment rationale and comparison table."
+    },
+    {
+      "fact": "Reasoning AI requires 100-1000x more tokens per task",
+      "covered": true,
+      "notes": "Theme 3 with direct quote."
+    },
+    {
+      "fact": "Approximately 100 AI factories in flight globally",
+      "covered": true,
+      "notes": "Theme 5 with quote."
+    },
+    {
+      "fact": "Networking revenue up 64% QoQ to $5B",
+      "covered": true,
+      "notes": "Theme 4 evidence."
+    },
+    {
+      "fact": "New Spectrum-X enterprise customers: Google Cloud and Meta",
+      "covered": true,
+      "notes": "Theme 4 explicitly names both."
+    },
+    {
+      "fact": "Gaming record of $3.8B (+48% QoQ, +42% YoY)",
+      "covered": true,
+      "notes": "Theme 7 with full figures."
+    }
+  ],
+  "summary": "An excellent, high-conviction analysis that nails all must-include facts, grounds every theme in verbatim transcript quotes, and frames the structural China-exclusion-as-pure-upside angle with PM-grade nuance. Themes are distinct and specific, the sentiment rationale invokes real management language, and the analyst comparison thoughtfully maps Q&A clustering to investor concerns. Only minor nit: the inferred ~$43B prior-quarter expectation in the comparison table could be more explicitly sourced."
+}

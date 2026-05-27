@@ -1,0 +1,100 @@
+# Palantir Q1 2026 Earnings Call
+# Date: May 4, 2026
+# Ticker: PLTR
+# Source: Motley Fool, fetched 2026-05-27
+
+# Palantir Technologies Q1 2026 Earnings Call Transcript
+
+**Date:** Monday, May 4, 2026
+**Ticker:** PLTR
+**Quarter:** Q1 2026
+
+---
+
+## PREPARED REMARKS
+
+### Ryan Taylor, Chief Revenue Officer and Chief Legal Officer
+
+The company achieved "85% year-over-year revenue growth, our highest overall revenue growth rate as a public company." The U.S. business, representing 79% of total revenue, surpassed 100% year-over-year growth for the first time since the DPO.
+
+Taylor emphasized AIP's competitive advantage: "AIP is the only platform that establishes a true AI no-slop zone." He highlighted major customer wins including AIG's multi-agentic underwriting deployment and partnerships with Motor and Freedom Mortgage to transform the mortgage industry.
+
+Government achievements included the USDA awarding Palantir "a contract of up to $300 million...to support American farmers, secure farmland, enhance supply chain resilience." Ship OS reduced manufacturing approval processes from "200 hours to 15 seconds."
+
+### Shyam Sankar, Chief Technology Officer
+
+Sankar discussed token economics, noting that GPT-4–equivalent performance "cost $20 per million tokens in early 2023 is now approximately a thousand times cheaper." He framed this as "Jevons' paradox," explaining that cheaper inference increases token consumption exponentially.
+
+On platform governance: "For every agent action, our customers need to answer three questions. Who authorized this? What did it cost? Can I trust what it did?"
+
+Sankar reported Maven Smart System usage "doubled in the past four months through March and is now 4x over the past twelve months." Regarding cybersecurity, he stated the company's models discovered "thousands of zero days across major operating systems and browsers."
+
+### David A. Glazer, Chief Financial Officer
+
+**Financial Highlights:**
+- Revenue: $1.633 billion (85% YoY, 16% sequentially)
+- U.S. revenue: $1.282 billion (104% YoY, 19% sequentially)
+- U.S. commercial revenue: $595 million (133% YoY, 18% sequentially)
+- Customer count: 1,007 (31% YoY growth)
+- TCV bookings: $2.4 billion (61% YoY growth)
+- Net dollar retention: 150% (up 1,100 basis points)
+- Adjusted gross margin: 88%
+- Adjusted operating margin: 60%
+- Rule of 40 score: 145 (up from 127)
+
+**2026 Guidance:**
+- Full-year revenue: $7.65B–$7.662B (71% YoY growth)
+- U.S. commercial revenue: Exceeding $3.224 billion (minimum 120% growth)
+- Adjusted free cash flow: $4.2B–$4.4B
+
+### Alexander C. Karp, Chief Executive Officer
+
+Karp emphasized the company's unique competitive position: "A normal company of our size would have 7,000 salespeople. Only seven of our salespeople actually even really sell." He attributed growth to product quality and customer focus rather than sales infrastructure.
+
+He stated: "Almost every single highlighted example of AI that actually is producing results in the U.S. is actually Palantir Technologies Inc." Karp stressed that "the theory of how you do AI and the practice in the enterprise are just radically different."
+
+Regarding talent acquisition, he noted: "Palantir Technologies Inc. is the most important degree in the world."
+
+---
+
+## Q&A SECTION
+
+### Question 1: Navigating AI Competition
+
+**Q:** How does Palantir expect to navigate an environment where AI is pressuring software companies' capabilities?
+
+**Shyam Sankar:** "We have always been counter-positioned against this sort of legacy thin software...focused entirely on building software that is focused on alpha and not beta."
+
+He emphasized the ontology as foundational: "The ontology is the body to the AI brains. You cannot actually interact with the enterprise...without ontology."
+
+**Alexander C. Karp:** Reiterated that nearly every real-world AI success case involves Palantir. He noted the gap between perception and practice: "They look the same to nontechnical people, but they do not look the same to practitioners."
+
+---
+
+### Question 2: Dan, Wedbush – Government vs. Commercial Balance
+
+**Q:** How does Palantir balance pursuing government versus commercial deals?
+
+**Alexander C. Karp:** "We always prioritize the U.S. warfighters over everything else. And when we believe or know...that the U.S. warfighter is in danger, we put the whole company against it."
+
+He explained the company's selectivity: "We are highly monogamous in the way we work. We are not trying to make you into a commodity. The only thing we will put above you is U.S. national security."
+
+Karp noted the constraint: "Our biggest problem currently in the U.S.—and why I believe we have 100% growth in the U.S.—is that we just cannot meet demand."
+
+---
+
+### Question 3: Mariana Perez Mora, Bank of America – Talent, AI Labs, Defense
+
+**Alexander C. Karp (Talent):** Described Palantir's recruiting environment as "super-competitive" but differentiated by actual outcomes.
+
+**Shyam Sankar (AI Lab Competition):** Explained that labs face challenges translating theoretical potential into practical value. He referenced instances where competitors acknowledged Palantir's role: "They were talking to different customers...how it has transformed X or Y—yeah, it did, in AIP."
+
+**Shyam Sankar (Defense):** Regarding budget uncertainty, he noted: "History would suggest...we are going to be in a continuing resolution, because for most of the time since Palantir Technologies Inc. has existed, there has always been a CR."
+
+He emphasized Palantir's strategic importance: "What we are providing is existential to moving the department forward."
+
+---
+
+### Closing Remarks from Alexander C. Karp (to Individual Investors)
+
+"Being on the front line of important things is painful. You get yelled at occasionally...We value your support, and we value your defense of us. We are defending you every day, and that is in great part what drives these results."

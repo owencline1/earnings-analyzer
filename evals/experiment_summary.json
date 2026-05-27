@@ -1,0 +1,47 @@
+[
+  {
+    "run": 1,
+    "transcript": "NVDA_Q1_FY26",
+    "overall_score": 0.96,
+    "fact_coverage": "11/11",
+    "memories_before": 12,
+    "memories_after": 16,
+    "memories_added": 4
+  },
+  {
+    "run": 2,
+    "transcript": "NVDA_Q2_FY26",
+    "overall_score": 0.84,
+    "fact_coverage": "11/12",
+    "memories_before": 16,
+    "memories_after": 21,
+    "memories_added": 5
+  },
+  {
+    "run": 3,
+    "transcript": "NVDA_Q3_FY26",
+    "overall_score": 0.92,
+    "fact_coverage": "12/12",
+    "memories_before": 21,
+    "memories_after": 25,
+    "memories_added": 4
+  },
+  {
+    "run": 4,
+    "transcript": "NVDA_Q4_FY26",
+    "overall_score": 0.92,
+    "fact_coverage": "14/14",
+    "memories_before": 25,
+    "memories_after": 30,
+    "memories_added": 5
+  },
+  {
+    "run": 5,
+    "transcript": "NVDA_Q1_FY27",
+    "overall_score": 0.96,
+    "fact_coverage": "12/12",
+    "memories_before": 30,
+    "memories_after": 34,
+    "memories_added": 4
+  }
+]

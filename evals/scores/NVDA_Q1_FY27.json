@@ -1,0 +1,94 @@
+{
+  "transcript_id": "NVDA_Q1_FY27",
+  "overall_score": 0.96,
+  "criterion_scores": [
+    {
+      "name": "Accuracy",
+      "score": 5,
+      "comment": "All numerical claims check out against the transcript: $82B revenue (+85% YoY, +20% QoQ), $13.5B sequential add, $75B DC, Hyperscale $38B/ACIE $37B, $49B FCF vs $35B Q4, $20B Vera CPU/$200B TAM, $145B supply commitments, dividend $0.01→$0.25, $80B+$39B buyback, H100 +20%/A100 +15%. Quoted passages are verbatim from the transcript. Ticker, quarter, and date correct."
+    },
+    {
+      "name": "Grounding",
+      "score": 5,
+      "comment": "Each theme has a direct quote or specific evidence tied to the transcript. Sentiment rationale cites Jensen's actual 'parabolic' language and specific capital return magnitudes. CFO vs CEO tone divergence is well-grounded in actual Kress vs Huang statements."
+    },
+    {
+      "name": "Specificity vs vagueness",
+      "score": 5,
+      "comment": "Themes are distinct and substantive — no boilerplate. TL;DR captures the unique call-specific takeaway (parabolic demand + Vera CPU franchise + ex-China guide). Specific quantitative framing throughout (e.g., ACIE growing 2.6x faster QoQ, FCF +40% QoQ outpacing revenue +20%)."
+    },
+    {
+      "name": "Coverage of important topics",
+      "score": 5,
+      "comment": "All seven themes hit major consequential items: segmentation restructuring, Vera CPU disclosure, capital return, supply commitments, VeraRubin/CFO hedge, networking/XDR, and the 'parabolic' demand register. Doesn't miss any obvious consequential topic a senior PM would flag."
+    },
+    {
+      "name": "Analyst comparison quality",
+      "score": 4,
+      "comment": "Strong use of specific analyst names (Moore, Reitzes, Rasgon, Arya, Schneider, Arcuri, Buchalter) and ties Q&A clustering to investment-relevant topics. Headline 'beat' is justified. Expected values are reasonably inferred where consensus wasn't stated. Slight weakness: the consensus figures (~$77B, ~$85-88B) are presented without source attribution, which is acceptable but not airtight. Narrative goes well beyond 'they beat' with the CFO/CEO divergence call-out."
+    }
+  ],
+  "fact_checks": [
+    {
+      "fact": "Revenue of $82B, up 85% year-over-year and 20% sequentially (record sequential growth of $13.5B)",
+      "covered": true,
+      "notes": "In TL;DR and analyst comparison table."
+    },
+    {
+      "fact": "Q2 FY27 guidance of $91B ±2%",
+      "covered": true,
+      "notes": "TL;DR and analyst comparison; ±2% width called out as conviction signal."
+    },
+    {
+      "fact": "Data center revenue of $75B, up 92% YoY",
+      "covered": true,
+      "notes": "Analyst comparison table and segmentation theme."
+    },
+    {
+      "fact": "New business segmentation: data center split into Hyperscale ($38B) and ACIE ($37B)",
+      "covered": true,
+      "notes": "Dedicated theme #2 with full detail."
+    },
+    {
+      "fact": "Vera CPU positioned as a $20B standalone revenue opportunity within a $200B TAM",
+      "covered": true,
+      "notes": "Dedicated theme #3."
+    },
+    {
+      "fact": "Jensen's 'demand has gone parabolic' driven by agentic AI",
+      "covered": true,
+      "notes": "Theme #1 with verbatim quote."
+    },
+    {
+      "fact": "Dividend raised from $0.01 to $0.25 (25x)",
+      "covered": true,
+      "notes": "Theme #4 capital return."
+    },
+    {
+      "fact": "$80B new share repurchase authorization (in addition to $39B remaining)",
+      "covered": true,
+      "notes": "Theme #4 with both figures called out."
+    },
+    {
+      "fact": "China DC compute explicitly excluded from Q2 guidance",
+      "covered": true,
+      "notes": "Analyst comparison table and narrative explicitly highlights this."
+    },
+    {
+      "fact": "VeraRubin broader frontier adoption than Blackwell",
+      "covered": true,
+      "notes": "Theme #6 with verbatim Jensen quote."
+    },
+    {
+      "fact": "LPX/custom accelerators characterized as niche",
+      "covered": true,
+      "notes": "Mentioned in narrative with '10-20%' ceiling framing, though could have been its own theme."
+    },
+    {
+      "fact": "New Anthropic partnership in expanded frontier coverage",
+      "covered": false,
+      "notes": "Not explicitly called out in any theme or the analyst comparison; a notable omission given the strategic significance."
+    }
+  ],
+  "summary": "A high-quality, PM-grade analysis with strong specificity, accurate numbers, well-grounded quotes, and intelligent use of CFO vs CEO tone divergence. Themes are distinct and capture the call's unique signals (parabolic demand, ACIE segmentation, Vera CPU franchise, capital return magnitude). Minor gap: the Anthropic partnership wasn't explicitly surfaced as a coverage point, and consensus figures in the comparison lack attribution. Overall an excellent analysis."
+}

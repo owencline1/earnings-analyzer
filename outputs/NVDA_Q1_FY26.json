@@ -1,0 +1,132 @@
+{
+  "ticker": "NVDA",
+  "quarter": "Q1 FY2026",
+  "call_date": "2025-05-28",
+  "tldr": "NVIDIA delivered a $44B revenue quarter up 69% YoY with Blackwell now ~70% of data center compute, even as $10.5B in cumulative H20 China impact (write-downs plus unshippable revenue) and an $8B Q2 China headwind shape the outlook.",
+  "sentiment": {
+    "label": "bullish",
+    "confidence": 0.82,
+    "rationale": "Despite material China/H20 disruption ($4.5B write-down, $2.5B unshipped, $8B Q2 hit), management guided Q2 to $45B ±2% — a tight range signaling high conviction — with Blackwell ramping at ~1,000 NVL72 racks/week at hyperscalers, networking up 64% QoQ, and Jensen citing 'more orders today than at GTC' and 100 AI factories in flight. Reasoning AI demand framed as requiring '100-1,000x more tokens' is a structural step-change, and four enumerated positive surprises (reasoning, AI Diffusion rescission, enterprise readiness, industrial AI) reinforce a multi-vector growth thesis."
+  },
+  "themes": [
+    {
+      "title": "Blackwell ramp dominates data center, now ~70% of compute revenue",
+      "summary": "Data center revenue hit $39B (+73% YoY) with Blackwell at nearly 70% of DC compute. Hyperscalers are deploying ~1,000 GB200 NVL72 racks per week, Microsoft has deployed tens of thousands of Blackwell GPUs heading to hundreds of thousands, and GB300 production ships in Q2.",
+      "evidence": "\"Blackwell contributed nearly 70% of data center compute revenue\" and \"major hyperscalers deploying ~1,000 NVL72 racks weekly.\""
+    },
+    {
+      "title": "China/H20 export controls create $10.5B cumulative hit, $50B TAM declared closed",
+      "summary": "NVIDIA recognized $4.6B of H20 pre-April 9, wrote down $4.5B of H20 inventory/purchase obligations, was unable to ship $2.5B, and guides to an $8B H20 revenue loss in Q2. Jensen explicitly framed the China AI market as 'effectively closed' at ~$50B TAM, and stated they have no current mitigation.",
+      "evidence": "\"The $50 billion China market is effectively closed to US industry\" and Colette: $8 billion H20 Q2 impact confirmed."
+    },
+    {
+      "title": "Reasoning AI is a structural demand inflection driving NVL72 pull",
+      "summary": "Jensen positioned reasoning workloads as requiring 100-1,000x more tokens per task than one-shot inference, making GB200 NVL72's 40x throughput uplift over Hopper the reference architecture. This reframes inference from a commoditizing workload into a compute-intensive growth driver.",
+      "evidence": "\"Reasoning is compute intensive, requires hundreds to thousands of times more tokens per task than previous one-shot inference.\""
+    },
+    {
+      "title": "Networking accelerating faster than compute, with Google and Meta as new Spectrum-X customers",
+      "summary": "Networking revenue jumped 64% QoQ to $5B across three platforms (NVLink, Spectrum-X, BlueField). Jensen quantified Spectrum-X's value as raising cluster utilization from 50% to 85-90%, equating to '$4B of value on a $10B cluster.' Google Cloud and Meta were added as Spectrum-X customers this quarter.",
+      "evidence": "\"Networking revenue up 64% QoQ to $5 billion\" and \"Google Cloud and Meta as new Spectrum-X customers this quarter.\""
+    },
+    {
+      "title": "Order book deeper than at GTC with 100 AI factories in flight",
+      "summary": "Jensen explicitly stated the current order book exceeds the level at GTC, with 100 AI factories under construction globally and additional unannounced sovereign/enterprise projects in development — reinforcing multi-quarter demand visibility despite the China loss.",
+      "evidence": "\"We have more orders today than...at GTC\" with 100 AI factories in flight."
+    },
+    {
+      "title": "Four enumerated positive surprises broaden the growth narrative beyond hyperscalers",
+      "summary": "Jensen explicitly listed four upside drivers: (1) reasoning-driven inference demand, (2) AI Diffusion Rule rescission opening more geographies, (3) enterprise AI readiness via new RTX Pro systems, and (4) industrial AI/robotics tied to manufacturing reshoring. This diversifies the demand base away from a pure hyperscaler thesis.",
+      "evidence": "\"Four positive surprises: (1) reasoning AI exponential demand, (2) AI Diffusion rule rescission, (3) enterprise AI readiness with new RTX Pro systems, (4) industrial AI/robotics emergence.\""
+    },
+    {
+      "title": "Gaming surprise with record $3.8B quarter",
+      "summary": "Gaming delivered a record $3.8B, up 48% sequentially and 42% YoY — an outsized rebound that complements data center and provides a secondary growth vector typically modeled as mature.",
+      "evidence": "\"Gaming revenue: $3.8 billion (record), up 48% sequentially, 42% YoY.\""
+    }
+  ],
+  "analyst_comparison": {
+    "headline": "beat",
+    "details": [
+      {
+        "metric": "Total revenue",
+        "expected": "~$43B (in-line with prior $43B ±2% guide)",
+        "actual": "$44B, +69% YoY",
+        "delta": "+~$1B beat despite losing $2.5B of unshipped H20"
+      },
+      {
+        "metric": "Data center revenue",
+        "expected": "Continued sequential growth on Blackwell ramp",
+        "actual": "$39B, +73% YoY",
+        "delta": "Beat, with Blackwell at ~70% of DC compute"
+      },
+      {
+        "metric": "Q2 FY26 revenue guide",
+        "expected": "Analysts focused on whether Blackwell could offset $8B H20 loss (per Reitzes question)",
+        "actual": "$45B ±2%",
+        "delta": "Sequential growth maintained despite full $8B China hit — tight ±2% range signals high conviction"
+      },
+      {
+        "metric": "China/H20 impact",
+        "expected": "Analysts (Arya, Curry) probing magnitude and mitigation",
+        "actual": "$4.5B write-down + $2.5B unshipped in Q1; $8B Q2 hit; no current mitigation path",
+        "delta": "Worse than feared on magnitude, but absorbed within guide"
+      },
+      {
+        "metric": "Networking",
+        "expected": "Rakers asked about ethernet/attach rates",
+        "actual": "$5B, +64% QoQ; Google + Meta added to Spectrum-X",
+        "delta": "Strong beat on growth rate and customer wins"
+      },
+      {
+        "metric": "Gaming",
+        "expected": "Modeled as mature/seasonal",
+        "actual": "$3.8B record, +48% QoQ",
+        "delta": "Material upside surprise"
+      }
+    ],
+    "narrative": "Headline beat with Q1 revenue of $44B (+69% YoY) absorbing $2.5B of unshippable H20, and Q2 guide of $45B ±2% maintaining sequential growth despite a full $8B China headwind — the narrow ±2% range is unusually tight for a quarter with this much disruption and signals high management conviction in Blackwell's offset. Q&A clustered heavily on two topics: China/H20 mitigation (Arya, Reitzes, Curry) and demand durability/order book (Moore, Muse, Reitzes), which is the dominant tension in the stock. Jensen's explicit framing of the China market as 'effectively closed' at $50B TAM is a notable structural concession — guidance now effectively excludes China DC compute, so any thaw is pure upside. CFO Colette stayed numerically precise on the H20 quantification while Jensen leaned into qualitative upside (100 AI factories, reasoning demand, four surprises); the divergence is modest and consistent with normal CEO/CFO register. Networking's 64% QoQ jump and the addition of Google + Meta as Spectrum-X customers is the cleanest leading indicator of forward Blackwell system deployments."
+  },
+  "used_memories": [
+    {
+      "memory_id": "seed_001_segment_headlines",
+      "how_used": "Surfaced the $39B data center headline alongside the Blackwell ~70% sub-segment detail."
+    },
+    {
+      "memory_id": "seed_002_guidance_exclusions",
+      "how_used": "Flagged that the $45B Q2 guide effectively excludes China DC compute after the $50B TAM was declared 'closed,' making any China thaw pure upside."
+    },
+    {
+      "memory_id": "seed_003_qa_clustering",
+      "how_used": "Used Q&A clustering around China/H20 (Arya, Reitzes, Curry) and order book/demand (Moore, Muse) to prioritize themes."
+    },
+    {
+      "memory_id": "seed_006_ceo_language_register",
+      "how_used": "Weighted Jensen's 'hundreds to thousands of times more tokens' and 'more orders than at GTC' as structural-change signals in sentiment rationale."
+    },
+    {
+      "memory_id": "seed_007_guidance_range_width",
+      "how_used": "Highlighted the ±2% Q2 guide range as unusually tight given the $8B China disruption, signaling high management conviction."
+    },
+    {
+      "memory_id": "seed_008_cfo_vs_ceo_tone",
+      "how_used": "Noted modest CFO/CEO register divergence — Colette precise on H20 quantification, Jensen leaning qualitative on upside vectors."
+    },
+    {
+      "memory_id": "seed_010_nvda_dc_dominant",
+      "how_used": "Quantified data center as the dominant value driver at $39B and tracked Blackwell mix within it."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_003",
+      "how_used": "Recognized that the China DC exclusion pattern observed in Q1 FY27 originated here in Q1 FY26 with the explicit $50B TAM closure, making this the structural inflection point."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_006",
+      "how_used": "Used prior-gen rental price tightness framing as context for why reasoning-driven demand is structural rather than cyclical."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_007",
+      "how_used": "Contextualized Q1 FY26 networking +64% QoQ to $5B as the early ramp of what later became the $15B/quadrupling InfiniBand story in Q1 FY27."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "ticker": "NVDA",
+  "quarter": "Q2 FY2026",
+  "call_date": "2025-08-27",
+  "tldr": "NVIDIA delivered a $46.7B revenue beat with broad-based sequential growth, guided Q3 to $54B ±2% excluding any H20 China shipments, and framed a $3-4T AI infrastructure TAM through decade-end anchored by Blackwell/GB300 ramp and reasoning AI demand.",
+  "sentiment": {
+    "label": "bullish",
+    "confidence": 0.88,
+    "rationale": "Jensen explicitly described being 'at the beginning of an industrial revolution,' raised the infrastructure TAM from $1T compute-only to $3-4T, cited reasoning AI compute needs '100 times, a thousand times' higher than one-shot inference, and noted 'H100s sold out, H200s sold out.' Q3 guide of $54B (+~16% QoQ) with a tight ±2% range signals high management conviction, and the guide explicitly excludes $2-5B of potential H20 China upside.  Networking nearly doubled YoY (+98%) and Blackwell GB300 is ramping at ~1,000 racks/week."
+  },
+  "themes": [
+    {
+      "title": "Reasoning/Agentic AI as the structural demand driver",
+      "summary": "Jensen anchored 2026+ growth on reasoning workloads requiring 100-1,000x more compute than one-shot inference, with NVLink 72 rack-scale architecture as the reference platform delivering orders-of-magnitude speedups.",
+      "evidence": "\"computation requirements could be '100 times, a thousand times' higher than single-shot models\" and NVLink 72 delivers \"orders of magnitude speed up.\""
+    },
+    {
+      "title": "$3-4T AI infrastructure TAM reframe",
+      "summary": "Management upsized the multi-year opportunity from a prior $1T compute-only figure to $3-4T total AI infrastructure by decade-end, with NVIDIA capturing ~35% of the $50-60B per-gigawatt build cost as an 'infrastructure company' shipping six chip types per Rubin platform.",
+      "evidence": "\"NVIDIA represents '35 plus or minus' percent of ~$50-60 billion per gigawatt AI factory cost\" with top-four CSP CapEx \"doubling to $600 billion annually.\""
+    },
+    {
+      "title": "Blackwell/GB300 ramp at scale",
+      "summary": "Blackwell hit record levels with 17% sequential growth and GB300 production shipments began, with factories converted to ~1,000 racks/week and expected to accelerate in Q3. Colette confirmed Blackwell will be the 'lion's share' of the $7B Q2-Q3 guide-up.",
+      "evidence": "\"Blackwell platform reaching record levels with 17% sequential growth and GB300 production shipments beginning\" and \"approximately 1,000 racks per week.\""
+    },
+    {
+      "title": "Networking emerging as a major standalone franchise",
+      "summary": "Networking revenue hit a record $7.3B (+46% QoQ, +98% YoY), with the introduction of Spectrum XGS for gigascale AI-factory-to-AI-factory interconnect. Jensen reframed networking as a compute multiplier yielding $1-20B of value per $50B gigawatt facility.",
+      "evidence": "\"Networking achieved record $7.3 billion (46% sequential, 98% year-over-year growth)\" and \"choosing 'right networking' can improve efficiency 65% to 85-90%... '$1 to $20 billion' value in $50 billion gigawatt facilities.\""
+    },
+    {
+      "title": "H20/China as guidance-excluded optionality",
+      "summary": "Q3 guide of $54B explicitly excludes any H20 shipments to China; if licensing resolves, $2-5B of incremental revenue is possible. Jensen sized the broader China opportunity at $50B+ with ~50% annual growth potential and flagged Blackwell China approval as a 'real possibility.'",
+      "evidence": "\"we have not shipped any H20 based on those licenses\" with \"$2 to $5 billion potential Q3 shipment\" and China \"above $50 billion opportunity... with potential 50% annual growth.\""
+    },
+    {
+      "title": "Full-stack moat vs. ASIC/merchant silicon threat",
+      "summary": "Jensen reiterated his framing that custom ASICs are structurally niche, with 'very few products' reaching production, while NVIDIA's full-stack co-design and single programming model across cloud/on-prem/edge create durable lifetime utility.",
+      "evidence": "\"very few products go into production\" among ASIC startups; accelerated computing requires \"full stack co-design.\""
+    },
+    {
+      "title": "Demand-tightness signals across prior-gen and AI-native cohort",
+      "summary": "Jensen cited 'H100s sold out, H200s sold out' as evidence of capacity tightness, with AI-native startup funding nearly doubling to $180B and their revenue scaling 10x from $2B to $20B — supporting visibility into significant multi-year growth.",
+      "evidence": "\"H100s sold out, H200s sold out\" and \"AI-native startup funding reached $180 billion this year (versus $100 billion last year) with revenue scaling 10x from $2 billion to $20 billion.\""
+    }
+  ],
+  "analyst_comparison": {
+    "headline": "beat",
+    "details": [
+      {
+        "metric": "Total revenue",
+        "expected": "~$46B (implied from prior $45B ±2% guide)",
+        "actual": "$46.7B",
+        "delta": "Beat, with sequential growth across all platforms"
+      },
+      {
+        "metric": "Q3 revenue guide",
+        "expected": "Street ~$52-53B",
+        "actual": "$54B ±2% (excludes H20 China)",
+        "delta": "Above consensus; tight ±2% range signals high conviction"
+      },
+      {
+        "metric": "Data center YoY growth",
+        "expected": "Continued >50% YoY",
+        "actual": "+56% YoY",
+        "delta": "In-line to slightly ahead"
+      },
+      {
+        "metric": "Networking revenue",
+        "expected": "Strong sequential growth (analyst focus on Spectrum X/XGS)",
+        "actual": "$7.3B record, +46% QoQ / +98% YoY",
+        "delta": "Beat — nearly doubled YoY"
+      },
+      {
+        "metric": "Gaming revenue",
+        "expected": "Solid recovery",
+        "actual": "$4.3B record, +14% QoQ / +49% YoY",
+        "delta": "Beat"
+      },
+      {
+        "metric": "Q3 gross margin",
+        "expected": "~73%",
+        "actual": "73.3-73.5% ±50bp",
+        "delta": "In-line"
+      },
+      {
+        "metric": "H20 China contribution",
+        "expected": "Uncertain; analyst questions (Arya, Moore) probed sustainability",
+        "actual": "$0 shipped on new licenses; $2-5B Q3 optionality excluded from guide",
+        "delta": "Excluded — pure upside if resolved"
+      }
+    ],
+    "narrative": "NVIDIA beat on revenue ($46.7B) and guided Q3 to $54B ±2%, a tight range that signals high management conviction into the GB300 ramp. Critically, the guide explicitly excludes any H20 China shipments, meaning the disclosed $2-5B China optionality is pure upside — consistent with NVIDIA's now-recurring practice of zeroing out China DC compute from baseline guidance. Q&A clustered heavily around three topics: (1) 2026 visibility and growth drivers (Muse, Arcuri, Schneider), where Jensen leaned on reasoning AI compute intensity and the new $3-4T TAM; (2) China/H20 (Arya, Moore), where Kress provided the explicit $2-5B sizing; and (3) competitive threats from ASICs (Arya), where Jensen reused his familiar 'full-stack vs niche' template. Networking ($7.3B, +98% YoY) emerged as a standout with the Spectrum XGS introduction, and Colette confirmed Blackwell will be the 'lion's share' of the $7B sequential guide-up. CFO and CEO tone were aligned-bullish with no notable hedging divergence."
+  },
+  "used_memories": [
+    {
+      "memory_id": "seed_002_guidance_exclusions",
+      "how_used": "Flagged that Q3 $54B guide explicitly excludes $2-5B H20 China optionality as pure upside."
+    },
+    {
+      "memory_id": "seed_007_guidance_range_width",
+      "how_used": "Noted the ±2% guidance range as unusually tight, signaling high management conviction into GB300 ramp."
+    },
+    {
+      "memory_id": "seed_003_qa_clustering",
+      "how_used": "Used Q&A clustering (2026 visibility, China, ASIC threat) to prioritize themes."
+    },
+    {
+      "memory_id": "seed_005_first_time_disclosures",
+      "how_used": "Elevated Spectrum XGS and the $3-4T TAM reframe as first-time disclosures changing how the Street models NVIDIA."
+    },
+    {
+      "memory_id": "seed_006_ceo_language_register",
+      "how_used": "Quoted Jensen's 'industrial revolution' and 'orders of magnitude' phrasing as bullish register signals."
+    },
+    {
+      "memory_id": "seed_010_nvda_dc_dominant",
+      "how_used": "Anchored analysis on data center (+56% YoY) as the dominant value driver."
+    },
+    {
+      "memory_id": "seed_012_nvda_full_stack_moat",
+      "how_used": "Framed Jensen's ASIC response as the recurring full-stack vs niche moat narrative."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY26_003",
+      "how_used": "Recognized Jensen's '100x-1,000x more tokens' reasoning AI framing as the persistent structural argument from Q1 FY26."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_003",
+      "how_used": "Confirmed China DC compute exclusion from guidance is now a recurring structural feature, not one-time."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_004",
+      "how_used": "Identified Jensen's ASIC pushback as the familiar 'niche/limited production' template with full-stack pivot."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY26_001",
+      "how_used": "Recognized the networking-as-compute-multiplier framing ('65% to 85-90%' efficiency, $1-20B value) as Jensen's recurring ROI device."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_005",
+      "how_used": "Interpreted Schneider's Rubin question as probing incremental upside above prior visibility disclosures."
+    }
+  ]
+}

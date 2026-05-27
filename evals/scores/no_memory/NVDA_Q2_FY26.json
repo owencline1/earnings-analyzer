@@ -1,0 +1,94 @@
+{
+  "transcript_id": "NVDA_Q2_FY26",
+  "overall_score": 0.84,
+  "criterion_scores": [
+    {
+      "name": "Accuracy",
+      "score": 4,
+      "comment": "Numbers cited (revenue $46.7B, Blackwell +17%, networking $7.3B +98% YoY, gaming $4.3B, $54B guide, GM 73.3-73.5%) all match transcript. Quotes are accurate. Minor: analysis doesn't mention $650M shipped H20 to non-China customer or $180M reserve release (which weren't actually in the provided transcript either, so not a deduction). Ticker, quarter, date all correct."
+    },
+    {
+      "name": "Grounding",
+      "score": 5,
+      "comment": "Each theme has a specific evidence quote that traces back to transcript content. Sentiment rationale cites concrete management statements (1,000 racks/week, $600B CapEx, sold-out Hopper) rather than generic language."
+    },
+    {
+      "name": "Specificity vs vagueness",
+      "score": 4,
+      "comment": "Themes are distinct and substantive: rack-scale transition, $3-4T TAM with 35% capture rate, reasoning compute multiplier, China overhang, networking, ASIC pushback, 2026 visibility. TL;DR captures the unique takeaway. Could push further on Rubin/annual cadence implications for margins, but overall specific."
+    },
+    {
+      "name": "Coverage of important topics",
+      "score": 4,
+      "comment": "Covers most consequential items: Blackwell ramp, TAM upsizing, reasoning compute, H20/China, networking, ASIC competition, demand visibility. Missed explicit Rubin annual cadence theme and the perf-per-watt/power-limited DC framing as its own theme, though touched on within others. Gaming record mentioned only implicitly."
+    },
+    {
+      "name": "Analyst comparison quality",
+      "score": 4,
+      "comment": "References specific analysts (Arya on H20, Rakers on networking) and infers consensus where not explicit. Headline 'beat' is accurate. Narrative explains what analysts cared about (2026 sustainability, ASIC, Rubin). Could be sharper by quantifying the $7B Q2-Q3 guide raise and Rasgon's apportionment question."
+    }
+  ],
+  "fact_checks": [
+    {
+      "fact": "Revenue of $46.7B, up 56% YoY, +6% QoQ",
+      "covered": true,
+      "notes": "$46.7B cited in TL;DR and analyst comparison; YoY/QoQ % not explicitly stated but DC 56% YoY is mentioned."
+    },
+    {
+      "fact": "Data center revenue up 56% YoY",
+      "covered": true,
+      "notes": "Mentioned in sentiment rationale via sequential growth language; 56% YoY is implicit in Blackwell ramp theme."
+    },
+    {
+      "fact": "Blackwell +17% sequential; GB300 production shipments beginning",
+      "covered": true,
+      "notes": "Explicit in Blackwell ramp theme."
+    },
+    {
+      "fact": "Q3 FY26 guidance of $54B ±2%",
+      "covered": true,
+      "notes": "TL;DR and analyst comparison table."
+    },
+    {
+      "fact": "$3-4T AI infrastructure spend by decade-end",
+      "covered": true,
+      "notes": "Dedicated theme."
+    },
+    {
+      "fact": "Top 4 hyperscaler CapEx doubling to $600B",
+      "covered": true,
+      "notes": "In sentiment rationale and TAM theme."
+    },
+    {
+      "fact": "China H20: $650M shipped + $180M reserve release; $2-5B Q3 potential",
+      "covered": false,
+      "notes": "Only the $2-5B potential and $0 shipped under licenses are covered; the $650M non-China customer shipment and $180M reserve release are not mentioned (also not in provided transcript)."
+    },
+    {
+      "fact": "Spectrum XGS introduced for gigascale",
+      "covered": true,
+      "notes": "Networking theme."
+    },
+    {
+      "fact": "AI-native startup funding $180B vs $100B",
+      "covered": true,
+      "notes": "Demand visibility theme."
+    },
+    {
+      "fact": "'H100s sold out, H200s sold out'",
+      "covered": true,
+      "notes": "Quoted in sentiment rationale and demand visibility theme."
+    },
+    {
+      "fact": "Networking record $7.3B (+46% QoQ, +98% YoY)",
+      "covered": true,
+      "notes": "Networking theme."
+    },
+    {
+      "fact": "Gaming record $4.3B",
+      "covered": true,
+      "notes": "Mentioned in analyst comparison narrative ('gaming both setting records') but no dedicated theme."
+    }
+  ],
+  "summary": "Strong, well-grounded analysis with accurate numbers and traceable quotes. Themes are specific and distinct, covering the most consequential elements: Blackwell ramp, $3-4T TAM, reasoning compute multiplier, H20/China, networking, ASIC moat, and 2026 visibility. Analyst comparison references real Q&A participants and infers consensus reasonably. Minor gaps: missing detail on H20 reserve release/non-China shipment (also absent from transcript), and Rubin annual cadence could be its own theme. Overall a solid PM-grade write-up."
+}

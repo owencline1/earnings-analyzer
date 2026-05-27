@@ -1,0 +1,116 @@
+{
+  "ticker": "PLTR",
+  "quarter": "Q1 2026",
+  "call_date": "2026-05-04",
+  "tldr": "Palantir delivered its highest-ever public-company growth rate at 85% YoY with U.S. commercial up 133% and raised 2026 revenue guidance to ~$7.66B (71% growth), as AIP-led demand outpaces the company's ability to supply.",
+  "sentiment": {
+    "label": "bullish",
+    "confidence": 0.9,
+    "rationale": "Karp framed the quarter as a step-change with U.S. revenue crossing 100% growth 'for the first time since the DPO' and stated 'our biggest problem...is that we just cannot meet demand.' Rule of 40 jumped to 145, NDR expanded 1,100bps to 150%, and TCV bookings grew 61% — all consistent with structural, not cyclical, acceleration. Karp's superlative language ('the most important degree in the world,' 'almost every single highlighted example of AI...is actually Palantir') signals high management conviction.\n"
+  },
+  "themes": [
+    {
+      "title": "Acceleration to highest-ever growth rate, led by U.S. commercial",
+      "summary": "Total revenue grew 85% YoY to $1.633B with U.S. commercial up 133% YoY to $595M and overall U.S. revenue crossing 100% growth for the first time since direct listing. NDR expanded to 150% (+1,100bps) and Rule of 40 hit 145.",
+      "evidence": "'85% year-over-year revenue growth, our highest overall revenue growth rate as a public company.' U.S. business 'surpassed 100% year-over-year growth for the first time since the DPO.'"
+    },
+    {
+      "title": "Demand outstripping supply is the binding constraint",
+      "summary": "Karp explicitly framed capacity — not demand — as the gating factor on growth, an unusually direct admission that current results understate underlying pull.",
+      "evidence": "'Our biggest problem currently in the U.S.—and why I believe we have 100% growth in the U.S.—is that we just cannot meet demand.'"
+    },
+    {
+      "title": "AIP and the ontology as the practical-vs-theoretical AI moat",
+      "summary": "Management positioned Palantir as the operational layer that converts model capability into enterprise outcomes, with AIP framed as the 'no-slop zone' and the ontology as the substrate AI models cannot replace.",
+      "evidence": "'AIP is the only platform that establishes a true AI no-slop zone.' 'The ontology is the body to the AI brains. You cannot actually interact with the enterprise...without ontology.'"
+    },
+    {
+      "title": "Jevons paradox on token economics driving usage explosion",
+      "summary": "Sankar argued that ~1,000x cheaper inference since early 2023 expands rather than compresses Palantir's TAM, with Maven Smart System usage as a proof point (doubled in 4 months, 4x over 12 months).",
+      "evidence": "'$20 per million tokens in early 2023 is now approximately a thousand times cheaper.' Maven Smart System usage 'doubled in the past four months through March and is now 4x over the past twelve months.'"
+    },
+    {
+      "title": "Raised 2026 guidance with narrow range and aggressive U.S. commercial floor",
+      "summary": "Full-year 2026 revenue guided to $7.65–$7.662B (a roughly ±0.1% band, signaling high visibility) with U.S. commercial guided to exceed $3.224B (minimum 120% growth) and adjusted FCF of $4.2–$4.4B.",
+      "evidence": "'Full-year revenue: $7.65B–$7.662B (71% YoY growth)...U.S. commercial revenue: Exceeding $3.224 billion (minimum 120% growth)...Adjusted free cash flow: $4.2B–$4.4B.'"
+    },
+    {
+      "title": "Government franchise reinforced by USDA win and DoD indispensability",
+      "summary": "USDA awarded up to $300M, Ship OS collapsed approval cycles from 200 hours to 15 seconds, and Sankar called Palantir 'existential' to DoD modernization while flagging continuing-resolution risk as a normalized backdrop.",
+      "evidence": "USDA awarded Palantir 'a contract of up to $300 million.' 'What we are providing is existential to moving the department forward.' 'We are going to be in a continuing resolution.'"
+    },
+    {
+      "title": "Lean go-to-market as a structural margin and culture lever",
+      "summary": "Karp emphasized Palantir's anti-sales-force model — only seven true salespeople — as both a product-quality signal and a margin driver, consistent with 88% adjusted gross margin and 60% adjusted operating margin.",
+      "evidence": "'A normal company of our size would have 7,000 salespeople. Only seven of our salespeople actually even really sell.'"
+    }
+  ],
+  "analyst_comparison": {
+    "headline": "beat",
+    "details": [
+      {
+        "metric": "Revenue YoY growth",
+        "expected": "~50-60% (prior trajectory and Street modeling implied by analyst questions on AI competition)",
+        "actual": "85% YoY ($1.633B)",
+        "delta": "Material beat; highest growth rate as a public company"
+      },
+      {
+        "metric": "U.S. commercial growth",
+        "expected": "~75-90% based on prior quarters' trend",
+        "actual": "133% YoY ($595M)",
+        "delta": "Significant upside"
+      },
+      {
+        "metric": "Net dollar retention",
+        "expected": "~140% (continued sequential expansion implied)",
+        "actual": "150% (+1,100bps)",
+        "delta": "Beat; magnitude of expansion notable"
+      },
+      {
+        "metric": "2026 revenue guidance",
+        "expected": "Street consensus in the low-$7B range",
+        "actual": "$7.65–$7.662B (71% growth)",
+        "delta": "Raise; unusually narrow ±0.1% band"
+      },
+      {
+        "metric": "Rule of 40",
+        "expected": "~130 (vs. 127 prior)",
+        "actual": "145",
+        "delta": "Beat"
+      },
+      {
+        "metric": "TCV bookings",
+        "expected": "Continued strong growth (~40-50%)",
+        "actual": "$2.4B, +61% YoY",
+        "delta": "Beat"
+      }
+    ],
+    "narrative": "Palantir cleanly beat on every disclosed top-line and quality-of-revenue metric, with U.S. commercial (+133%) and NDR (150%) the standout surprises. The 2026 guide of $7.65–$7.662B is unusually tight (~±0.1%), signaling exceptional management conviction on near-term demand visibility — consistent with Karp's statement that supply, not demand, is the binding constraint. Analyst Q&A clustered around three concerns — AI/LLM disintermediation risk, government-vs-commercial allocation, and talent/lab competition — which management addressed with a consistent counter-positioning narrative (ontology + AIP as the practical execution layer). Notably, guidance does not appear to bake in any upside from resolution of the supply/capacity constraint Karp flagged, nor from a potential end to DoD continuing resolutions, both of which Sankar implicitly flagged as overhangs — these are the key excluded factors investors should monitor. No material CFO/CEO tone divergence: Glazer's numbers fully support Karp's superlatives."
+  },
+  "used_memories": [
+    {
+      "memory_id": "seed_003_qa_clustering",
+      "how_used": "Used Q&A clustering around AI competition, government/commercial balance, and AI-lab talent to identify which themes to elevate (ontology/AIP moat, demand-supply imbalance, defense indispensability)."
+    },
+    {
+      "memory_id": "seed_006_ceo_language_register",
+      "how_used": "Weighted Karp's superlatives ('highest growth rate as a public company,' 'cannot meet demand,' 'most important degree in the world') heavily in the bullish sentiment rationale."
+    },
+    {
+      "memory_id": "seed_007_guidance_range_width",
+      "how_used": "Flagged the unusually narrow ±0.1% 2026 revenue guidance band as a high-conviction signal in the analyst_comparison narrative."
+    },
+    {
+      "memory_id": "seed_002_guidance_exclusions",
+      "how_used": "Called out what the guide implicitly excludes — relief of the supply constraint and any DoD CR resolution — as upside optionality."
+    },
+    {
+      "memory_id": "seed_001_segment_headlines",
+      "how_used": "Surfaced headline segment totals (U.S. revenue $1.282B / +104%, U.S. commercial $595M / +133%) alongside growth rates."
+    },
+    {
+      "memory_id": "seed_008_cfo_vs_ceo_tone",
+      "how_used": "Checked CFO Glazer's numbers against Karp's superlatives and noted no divergence, reinforcing the bullish read."
+    }
+  ]
+}

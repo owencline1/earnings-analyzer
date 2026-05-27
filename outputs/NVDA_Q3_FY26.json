@@ -1,0 +1,136 @@
+{
+  "ticker": "NVDA",
+  "quarter": "Q3 FY2026",
+  "call_date": "2025-11-19",
+  "tldr": "NVIDIA delivered a record $57B quarter (+62% YoY) with $51B data center revenue, $500B Blackwell/Rubin visibility through 2026, and a tight $65B ±2% Q4 guide that explicitly excludes China DC compute.",
+  "sentiment": {
+    "label": "bullish",
+    "confidence": 0.9,
+    "rationale": "Record sequential growth of $10B (22% QoQ), data center +66% YoY to $51B, networking +162% YoY to $8.2B, Colette stating 'clouds are sold out' and GPU installed base 'fully utilized,' Jensen noting opportunity 'on top of the $500 billion,' GB300 already two-thirds of Blackwell revenue, and Rubin 'first silicon delivered' on schedule all signal structural demand strength. Tight ±2% guide range on a $65B quarter signals high management conviction."
+  },
+  "themes": [
+    {
+      "title": "$500B Blackwell/Rubin visibility with explicit upside framing",
+      "summary": "Management reaffirmed $500B in Blackwell and Rubin revenue visibility through end of 2026 and explicitly framed it as a floor, with Jensen citing opportunity for more on top.",
+      "evidence": "Colette: 'We are working into our $500 billion forecast... We shipped $50 billion this quarter... there's definitely an opportunity for us to have more on top of the $500 billion that we announced.'"
+    },
+    {
+      "title": "Data center dominance with networking inflecting",
+      "summary": "Data center hit a record $51B (+66% YoY) and networking surged to $8.2B (+162% YoY), with networking now a major standalone growth vector on top of compute.",
+      "evidence": "'Record Q3 data center revenue: $51 billion (66% YoY increase); Networking revenue: $8.2 billion (162% YoY growth).'"
+    },
+    {
+      "title": "Supply tight: clouds sold out, installed base fully utilized",
+      "summary": "Colette characterized the GPU installed base as fully utilized and cloud capacity as sold out, indicating demand continues to exceed supply through the Blackwell ramp.",
+      "evidence": "GPU installed base 'fully utilized' with 'clouds are sold out.'"
+    },
+    {
+      "title": "GB300 ramping faster than expected; Rubin on schedule",
+      "summary": "GB300 already represents roughly two-thirds of Blackwell revenue this quarter, and Rubin first silicon has been delivered, keeping the 2026 platform transition on track.",
+      "evidence": "'GB 300 now comprises roughly two-thirds of total Blackwell revenue' and 'Rubin platform on schedule for 2026 ramp with first silicon delivered.'"
+    },
+    {
+      "title": "China DC compute excluded from guidance",
+      "summary": "Q4 guidance of $65B ±2% assumes zero China data center compute revenue, continuing the multi-quarter exclusion pattern and leaving China as discrete upside optionality.",
+      "evidence": "Colette: 'we are not assuming any data center compute revenue from China.'"
+    },
+    {
+      "title": "Anthropic win and full-stack moat vs ASICs",
+      "summary": "Anthropic's first-time deployment on NVIDIA architecture, alongside AWS/Humane's 150K accelerator buildout, reinforces the full-stack platform pitch Jensen used to deflect ASIC competition.",
+      "evidence": "'Strategic partnership with Anthropic (first time on NVIDIA architecture)' and Jensen on ASICs: 'today, we've gotta build entire racks... the complexity of the problem is much higher... five things that makes us special.'"
+    },
+    {
+      "title": "Margins held in mid-70s despite rising input costs",
+      "summary": "Non-GAAP gross margin of 73.6% with Colette committing to hold mid-70s margins despite rising input costs, signaling pricing power through the GB300/Rubin transition.",
+      "evidence": "Colette: 'Input costs are on the rise but we are working to hold gross margins in the mid-seventies.'"
+    }
+  ],
+  "analyst_comparison": {
+    "headline": "beat",
+    "details": [
+      {
+        "metric": "Q3 Revenue",
+        "expected": "~$54-55B (implied by prior $500B framework and analyst questions)",
+        "actual": "$57.0B",
+        "delta": "+$2-3B beat"
+      },
+      {
+        "metric": "Data Center Revenue",
+        "expected": "~$48-49B run-rate",
+        "actual": "$51.0B (+66% YoY)",
+        "delta": "Beat; sequential acceleration"
+      },
+      {
+        "metric": "Networking Revenue",
+        "expected": "Continued ramp from $15B H1 pace",
+        "actual": "$8.2B (+162% YoY)",
+        "delta": "Strong beat; quadrupling trajectory intact"
+      },
+      {
+        "metric": "Q4 Revenue Guidance",
+        "expected": "~$61-62B consensus",
+        "actual": "$65B ±2%",
+        "delta": "Meaningful raise"
+      },
+      {
+        "metric": "Non-GAAP Gross Margin",
+        "expected": "~73% (mid-70s commitment)",
+        "actual": "73.6%",
+        "delta": "In line"
+      },
+      {
+        "metric": "China DC Contribution",
+        "expected": "Zero (per recurring exclusion)",
+        "actual": "Zero assumed in guide",
+        "delta": "In line; pure upside optionality preserved"
+      }
+    ],
+    "narrative": "NVIDIA beat across the headline metrics with $57B revenue and a $65B Q4 guide that comes in a notably tight ±2% range — signaling high management conviction into the GB300 ramp. As with prior quarters, the guide explicitly excludes China DC compute, so any China thaw is incremental. Analyst Q&A clustered heavily around three themes: the $500B visibility number (Moore, Schneider implicitly), supply/bottlenecks (Muse, Arcuri), and competitive threats from ASICs (Rakers) — all of which management addressed with the now-familiar full-lifecycle/full-stack framing. Schneider's inference-mix question elicited Jensen's three-scaling-laws answer (pretraining/post-training/inference scaling exponentially), reinforcing the demand-durability narrative. Colette's mid-70s margin commitment despite rising input costs and Jensen's confidence on supply planning suggest the CFO and CEO are aligned — no divergence flag this quarter."
+  },
+  "used_memories": [
+    {
+      "memory_id": "seed_001_segment_headlines",
+      "how_used": "Surfaced headline data center ($51B) and networking ($8.2B) totals as standalone theme anchors."
+    },
+    {
+      "memory_id": "seed_002_guidance_exclusions",
+      "how_used": "Flagged the explicit China DC compute exclusion from the $65B Q4 guide as a discrete theme and in analyst_comparison."
+    },
+    {
+      "memory_id": "seed_003_qa_clustering",
+      "how_used": "Identified $500B visibility, supply bottlenecks, and ASIC competition as clustered Q&A topics and elevated them in themes/narrative."
+    },
+    {
+      "memory_id": "seed_007_guidance_range_width",
+      "how_used": "Called out the tight ±2% range on $65B as a high-conviction signal in the analyst_comparison narrative."
+    },
+    {
+      "memory_id": "seed_009_supply_commitments",
+      "how_used": "Read 'clouds sold out' and 'installed base fully utilized' as forward demand indicators warranting a standalone theme."
+    },
+    {
+      "memory_id": "seed_010_nvda_dc_dominant",
+      "how_used": "Prioritized quantifying the $51B data center segment as the dominant value driver."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_003",
+      "how_used": "Confirmed China DC exclusion is a recurring structural feature of NVDA guidance, now extending into Q3 FY26."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_007",
+      "how_used": "Contextualized $8.2B networking (+162% YoY) as continuation of the InfiniBand/XDR quadrupling trajectory."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q2_FY26_003",
+      "how_used": "Used GB300 production-rate framing to interpret the 'two-thirds of Blackwell revenue' disclosure as ramp acceleration."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_008",
+      "how_used": "Recognized Jensen's response to Rakers on ASICs as the canonical full-lifecycle competitive framing."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_005",
+      "how_used": "Read Schneider's inference-mix question as anchoring on prior visibility framework, with Jensen pivoting to three-scaling-laws upside enumeration."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "transcript_id": "NVDA_Q1_FY26",
+  "overall_score": 0.88,
+  "criterion_scores": [
+    {
+      "name": "Accuracy",
+      "score": 5,
+      "comment": "All numerical claims match transcript: $44B revenue +69% YoY, $39B DC +73%, $4.5B write-down, $2.5B unshipped, $8B Q2 hit, Blackwell ~70% of DC compute, networking $5B +64% QoQ. Quotes are verbatim or accurate paraphrases. Ticker/date/quarter labels correct."
+    },
+    {
+      "name": "Grounding",
+      "score": 5,
+      "comment": "Each theme has direct quoted evidence from prepared remarks or Q&A. Sentiment rationale cites specific management statements (orders vs GTC, 100 AI factories, 100-1000x tokens). No generic filler."
+    },
+    {
+      "name": "Specificity vs vagueness",
+      "score": 4,
+      "comment": "Themes are distinct and substantive (Blackwell mix, reasoning AI, China, networking, sovereign/enterprise, reshoring). TL;DR captures the unique tension of the quarter. Could push harder on the $4B value-on-$10B-cluster ROI math or the 40x Hopper throughput as a standalone insight, but specificity is strong."
+    },
+    {
+      "name": "Coverage of important topics",
+      "score": 4,
+      "comment": "Covers Blackwell ramp, reasoning AI, China headwind, networking, sovereign/enterprise, and reshoring. Missed: Gaming record of $3.8B (a must-include fact), GB300 sampling/Q2 production, and the modified H20 variant question. Otherwise comprehensive."
+    },
+    {
+      "name": "Analyst comparison quality",
+      "score": 5,
+      "comment": "Explicitly maps Arya/Curry to China, Reitzes to guidance bridge, Moore to reasoning AI, Rakers to networking. Headline 'beat' is justified. Narrative goes beyond surface and quantifies the offset ($8B H20 absorbed, $45B guide above feared). Acknowledges expectations were inferred from questions."
+    }
+  ],
+  "fact_checks": [
+    {
+      "fact": "Revenue of $44B, up 69% year-over-year",
+      "covered": true,
+      "notes": "TL;DR and analyst_comparison both cite '$44B, +69% YoY'."
+    },
+    {
+      "fact": "Data center revenue of $39B, up 73% YoY",
+      "covered": true,
+      "notes": "In analyst_comparison table."
+    },
+    {
+      "fact": "H20: $4.5B write-down and $2.5B lost H20 revenue",
+      "covered": true,
+      "notes": "China theme and comparison table cite both figures."
+    },
+    {
+      "fact": "Blackwell contributed nearly 70% of data center compute revenue",
+      "covered": true,
+      "notes": "Theme 1 evidence quotes this directly."
+    },
+    {
+      "fact": "'$50 billion China market is effectively closed to US industry'",
+      "covered": true,
+      "notes": "Quoted directly in China theme evidence."
+    },
+    {
+      "fact": "Q2 FY26 guidance $45B ±2% with $8B H20 loss",
+      "covered": true,
+      "notes": "Cited in comparison table and China theme."
+    },
+    {
+      "fact": "Reasoning AI requires 100-1000x more tokens",
+      "covered": true,
+      "notes": "Theme 2 quotes this directly."
+    },
+    {
+      "fact": "~100 AI factories in flight",
+      "covered": true,
+      "notes": "Cited in sentiment rationale and global build-out theme."
+    },
+    {
+      "fact": "Networking +64% QoQ to $5B",
+      "covered": true,
+      "notes": "Networking theme and comparison table."
+    },
+    {
+      "fact": "New Spectrum-X customers: Google Cloud and Meta",
+      "covered": true,
+      "notes": "Networking theme evidence."
+    },
+    {
+      "fact": "Gaming record of $3.8B (+48% QoQ, +42% YoY)",
+      "covered": false,
+      "notes": "Not mentioned anywhere in the analysis — a meaningful omission given gaming hit an all-time record."
+    }
+  ],
+  "summary": "Strong, well-grounded analysis with accurate numbers, verbatim quotes, and intelligent linkage of analyst questions to management responses. Themes are distinct and the bullish-but-nuanced sentiment is well supported. Main weakness is omission of the gaming record (a must-include) and lack of mention of GB300 or the modified H20 variant question. Overall a high-quality PM-grade write-up."
+}

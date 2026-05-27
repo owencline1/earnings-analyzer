@@ -1,0 +1,102 @@
+# NVIDIA Q1 FY2026 Earnings Call
+# Date: May 28, 2025
+# Ticker: NVDA
+# Source: Rev.com, fetched 2026-05-27
+# Fidelity: hybrid
+
+# NVIDIA Q1 2026 Earnings Call Transcript
+
+**Date:** May 28, 2025 | **Ticker:** $NVDA | **Quarter:** Q1 FY2026
+
+---
+
+## PREPARED REMARKS
+
+### Toshiya Hari (Investor Relations)
+
+Opening remarks acknowledging webcast availability and legal disclosures regarding forward-looking statements and non-GAAP financial measures.
+
+### Colette Kress (CFO)
+
+**Financial Highlights:**
+- Revenue: $44 billion, up 69% YoY, exceeding outlook
+- Data center revenue: $39 billion, up 73% YoY
+- Recognized $4.6 billion in H20 revenue prior to April 9 export controls
+- Wrote down $4.5 billion in H20 inventory and purchase obligations
+- Unable to ship $2.5 billion in H20 revenue due to export restrictions
+
+**Product Updates:**
+- Blackwell contributed nearly 70% of data center compute revenue
+- GB200 NVL racks generally available; major hyperscalers deploying ~1,000 NVL72 racks weekly
+- Microsoft deployed tens of thousands of Blackwell GPUs; expected to ramp to hundreds of thousands
+- GB300 sampling began; production shipments expected later in Q2
+- Networking revenue up 64% QoQ to $5 billion
+- Gaming revenue: $3.8 billion (record), up 48% sequentially, 42% YoY
+- Pro visualization: $509 million, flat sequentially, up 19% YoY
+- Automotive: $567 million, down 1% sequentially, up 72% YoY
+
+**Outlook for Q2 FY2026:**
+- Total revenue: $45 billion ±2%
+- Expects $8 billion loss in H20 revenue
+- GAAP/non-GAAP gross margins: 71.8%/72% ±50bps
+- GAAP/non-GAAP operating expenses: ~$5.7B/$4B
+- Tax rate: 16.5% ±1%
+
+### Jensen Huang (CEO)
+
+**Export Controls Commentary:**
+"China is one of the world's largest AI markets...The $50 billion China market is effectively closed to US industry."
+
+**On DeepSeek and Reasoning AI:**
+"Reasoning is compute intensive, requires hundreds to thousands of times more tokens per task than previous one-shot inference."
+
+**On Manufacturing:**
+"Our goal from chip to supercomputer built in America within a year."
+
+**Growth Drivers Identified:**
+1. Reasoning AI inference demand surge
+2. AI Diffusion Rule rescission
+3. Enterprise AI readiness
+4. Industrial AI and robotics expansion
+
+---
+
+## QUESTION & ANSWER SESSION
+
+### Joe Moore (Morgan Stanley)
+**Q:** Can you quantify inference demand you're serving and discuss whether reasoning models require full NVL72 solutions?
+
+**Jensen:** "Grace Blackwell, NVLink 72 is the ideal engine today...for reasoning AI." Explained that reasoning requires 100-1,000x more tokens than one-shot chatbots, driving demand for GB200's 40x throughput improvement over Hopper.
+
+### Vivek Arya (Bank of America)
+**Q:** Clarification on China impact and $1 trillion AI spending timeline?
+
+**Colette:** Confirmed H20 write-downs represent inventory/purchase commitments; $50 billion TAM permanently lost due to export controls.
+
+**Jensen:** Positioned AI as essential infrastructure like electricity and internet; every country and industry will require it, with build-out just beginning across enterprise, telco, and factory segments.
+
+### CJ Muse (Cantor Fitzgerald)
+**Q:** Are additional large GPU cluster announcements pending, and how do orders affect lead times?
+
+**Jensen:** "We have more orders today than...at GTC" with 100 AI factories in flight. Emphasized every country needs AI infrastructure; numerous unannounced projects under development globally.
+
+### Ben Reitzes (Melius)
+**Q:** Guidance math and conviction on sequential growth given AI Diffusion rescission?
+
+**Colette:** Confirmed $8 billion H20 Q2 impact; Blackwell growth offsetting China decline.
+
+**Jensen:** Identified four positive surprises: (1) reasoning AI exponential demand, (2) AI Diffusion rule rescission, (3) enterprise AI readiness with new RTX Pro systems, (4) industrial AI/robotics emergence during manufacturing reshoring.
+
+### Timothy Curry (UBS)
+**Q:** Has modified H20 variant been approved for China; timeline for returning to $7-8B quarterly run rates?
+
+**Jensen:** "We have limited options...we don't have anything at the moment" but exploring possibilities. Stated new export limits make Hopper reduction impossible; waiting to "engage the administration."
+
+### Jake/Aaron Rakers (Wells Fargo)
+**Q:** Color on networking strength, particularly ethernet adoption and attach rates?
+
+**Jensen:** Detailed three networking platforms—NVLink (scale-up), SpectrumX (scale-out ethernet), Bluefield (control plane)—all growing. Noted SpectrumX improvements raising cluster utilization from 50% to 85-90%, creating "$4 billion value" on $10B clusters. Added Google Cloud and Meta as new Spectrum-X customers this quarter.
+
+---
+
+**Call Concluded:** Approximately 1:02:34 with Jensen's closing remarks on five growth pillars and invitation to GTC Paris.

@@ -1,0 +1,126 @@
+# NVIDIA Q3 FY2026 Earnings Call
+# Date: November 19, 2025
+# Ticker: NVDA
+# Source: Motley Fool, fetched 2026-05-27
+# Fidelity: hybrid
+
+# Nvidia (NVDA) Q3 2026 Earnings Call Transcript
+
+**Date:** November 19, 2025 | **Ticker:** NVDA | **Quarter:** Q3 2026
+
+---
+
+## Prepared Remarks
+
+### Colette Kress, EVP and CFO
+
+"We delivered another outstanding quarter with revenue of $57 billion, up 62% year over year and a record sequential revenue growth of $10 billion or 22%."
+
+Key highlights from Kress's opening:
+- Record Q3 data center revenue: $51 billion (66% YoY increase)
+- Networking revenue: $8.2 billion (162% YoY growth)
+- Visibility to $500 billion in Blackwell and Rubin revenue through end of 2026
+- GPU installed base "fully utilized" with "clouds are sold out"
+- GAAP gross margin: 73.4%; non-GAAP: 73.6%
+- Q4 revenue guidance: $65 billion ±2% (implying 14% sequential growth)
+- China data center assumption: "we are not assuming any data center compute revenue from China"
+
+### Jensen Huang, President and CEO
+
+Huang outlined three fundamental platform shifts driving infrastructure investment:
+
+1. **CPU to GPU acceleration** - addressing post-Moore's Law computing needs
+2. **Generative AI mainstreaming** - replacing classical ML in search, recommendations, ad targeting
+3. **Agentic AI emergence** - autonomous reasoning systems transforming enterprises
+
+"NVIDIA Corporation is uniquely addressing each of the three transformations."
+
+Key ecosystem developments:
+- Strategic partnership with Anthropic (first time on NVIDIA architecture)
+- AWS and Humane deploying up to 150,000 AI accelerators
+- GB 300 now comprises roughly two-thirds of total Blackwell revenue
+- Rubin platform on schedule for 2026 ramp with "first silicon delivered"
+
+---
+
+## Q&A Section
+
+### Joseph Moore, Morgan Stanley
+
+**Q:** Update on the $500 billion Blackwell/Rubin forecast through 2026?
+
+**Colette Kress:** "Yes. That's correct. We are working into our $500 billion forecast... We shipped $50 billion this quarter... there's definitely an opportunity for us to have more on top of the $500 billion that we announced."
+
+---
+
+### C.J. Muse, Cantor Fitzgerald
+
+**Q:** Can supply catch up with demand in the next 12-18 months?
+
+**Jensen Huang:** "We've done a really good job planning our supply chain... NVIDIA Corporation's supply chain basically includes every technology company in the world... we were planning for a big year."
+
+---
+
+### Vivek Arya, Bank of America Securities
+
+**Q:** Revenue per gigawatt assumptions in the $500 billion number?
+
+**Jensen Huang:** "In each generation... Blackwell generation... is probably 30 plus or minus... one gigawatt of power... performance per watt... is incredibly important... choosing the right architecture matters so much now."
+
+---
+
+### Ben Reitzes, Melius
+
+**Q:** Plans for $500 billion in potential free cash flow; investment strategy in ecosystem?
+
+**Jensen Huang:** "Using cash to fund our growth... we're gonna continue to do stock buyback... [with] investments... expanding the reach of CUDA, expanding the ecosystem... we get a share of their company... I fully expect that investment to translate to extraordinary returns."
+
+---
+
+### Jim Schneider, Goldman Sachs
+
+**Q:** AI inference percentage expectations for next year?
+
+**Jensen Huang:** "There are three scaling laws... pre-training... post-training... post-training has found incredible algorithms... inference... is scaling exponentially... Grace Blackwell is just an order of magnitude better."
+
+---
+
+### Timothy Arcuri, UBS
+
+**Q:** Single biggest bottleneck constraining growth?
+
+**Jensen Huang:** "These are all issues and they're all constraints... when you're growing at the rate that we are... how could anything be easy?... our architecture has to deliver the best value... I'm very confident that NVIDIA Corporation's architecture is the best performance per TCO."
+
+---
+
+### Stacy Rasgon, Bernstein Research
+
+**Q:** Margin pressures and OpEx growth expectations for fiscal 2027?
+
+**Colette Kress:** "Input costs are on the rise but we are working to hold gross margins in the mid-seventies... we're gonna continue to see our investments on innovating more and more both our software, both our systems, and our hardware."
+
+---
+
+### Aaron Rakers, Wells Fargo
+
+**Q:** Has the role of AI ASICs in customer architecture buildouts changed?
+
+**Jensen Huang:** "You're competing against teams... back in the hopper day... we would build one GPU... today, we've gotta build entire racks... the complexity of the problem is much higher... five things that makes us special... we accelerate every phase of that transition."
+
+---
+
+## Key Financial Metrics
+
+| Metric | Value |
+|--------|-------|
+| Q3 Total Revenue | $57.0B |
+| YoY Growth | 62% |
+| Sequential Growth | 22% ($10B) |
+| Data Center Revenue | $51.0B |
+| Networking Revenue | $8.2B |
+| Gaming Revenue | $4.3B |
+| Professional Visualization | $760M |
+| Automotive Revenue | $592M |
+| GAAP Gross Margin | 73.4% |
+| Non-GAAP Gross Margin | 73.6% |
+| Q4 Revenue Guidance | $65B ±2% |

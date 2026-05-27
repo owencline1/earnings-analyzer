@@ -1,0 +1,132 @@
+{
+  "ticker": "MSFT",
+  "quarter": "Q3 FY2026",
+  "call_date": "2026-04-29",
+  "tldr": "Microsoft delivered a strong Q3 with Microsoft Cloud at $54B (+29%) and AI ARR surpassing $37B (+123%), while raising CY2026 CapEx to $190B amid persistent supply constraints through 2026.",
+  "sentiment": {
+    "label": "bullish",
+    "confidence": 0.82,
+    "rationale": "AI ARR hit $37B growing 123%, Copilot paid seats surpassed 20M (+250% YoY), commercial RPO reached $627B (+99%), and Azure guided to 39-40% CC growth in Q4. Margin commentary was notably constructive: Amy Hood stated AI margins exceed those of prior cloud transitions, and FY26 op margins are still expected up ~1 point despite massive AI investment. Supply remains constrained through 2026 — typically a demand-positive signal — and CapEx is stepping to $190B for CY26. Tempered slightly by the 46% bookings decline including OpenAI normalization and a sharp Gaming/Xbox decline."
+  },
+  "themes": [
+    {
+      "title": "AI business at $37B ARR with margin structure better than feared",
+      "summary": "AI annual revenue run rate surpassed $37B (+123% YoY), and management explicitly framed AI margins as exceeding cloud-transition-era margins due to usage-based pricing, royalty-free OpenAI IP, and first-party hardware efficiency.",
+      "evidence": "\"AI business margins exceed cloud transition-era margins due to usage-based pricing models capturing value more effectively. Royalty-free IP from partnerships, first-party hardware efficiency gains, and accelerated fleet efficiency work compress costs while expanding margins.\""
+    },
+    {
+      "title": "CapEx steps up to $190B for CY2026 with supply constrained through year-end",
+      "summary": "Q4 CapEx will exceed $40B, with CY2026 CapEx of $190B including $25B from higher component pricing. Supply remains constrained through 2026 — a demand-side tell consistent with Azure guided to 39-40% CC growth.",
+      "evidence": "\"Capital expenditures expected over $40 billion in Q4, with $190 billion expected for calendar 2026 (including $25 billion from higher component pricing). Supply expected to remain constrained through 2026.\""
+    },
+    {
+      "title": "Copilot monetization scaling: 20M+ paid seats and shift to user-plus-usage model",
+      "summary": "M365 Copilot paid seats surpassed 20M (+250% YoY), customers with >50K seats quadrupled, and GitHub Copilot moves to usage-based pricing June 1. Nadella framed the broader shift as 'per-user and usage business'.",
+      "evidence": "\"The basic transformation of any per-user business of ours will become per-user and usage business.\""
+    },
+    {
+      "title": "OpenAI agreement restructured: revenue share to 2030, royalty-free IP to 2032",
+      "summary": "The revised OpenAI partnership extends revenue share through 2030 and makes IP access royalty-free through 2032, eliminating prior revenue-share obligations to OpenAI and providing modeling predictability — also driving the 46% headline bookings decline as Azure commitments from OpenAI normalize.",
+      "evidence": "\"Revenue share extending through 2030 provides predictability, with IP becoming royalty-free eliminating prior revenue-share obligations to OpenAI.\""
+    },
+    {
+      "title": "Azure growth durability supported by $627B RPO",
+      "summary": "Commercial RPO reached $627B, up 99% YoY, underpinning confidence in Azure's guided 39-40% CC Q4 growth and the elevated CapEx trajectory.",
+      "evidence": "\"Commercial RPO reached $627 billion (up 99% year-over-year).\""
+    },
+    {
+      "title": "Foundry + Fabric data/AI platform traction",
+      "summary": "Foundry has 10,000+ multi-model customers with 300+ processing over 1 trillion tokens; Fabric reached 35,000 paid customers (+60%) with OneLake data up ~4x; 15,000+ customers use both — a meaningful enterprise AI-context stack proof point.",
+      "evidence": "\"Fabric now has 35,000 paid customers (up 60%), with OneLake data increasing nearly 4x. Over 15,000 customers use both Foundry and Fabric.\""
+    },
+    {
+      "title": "More Personal Computing weakness — Gaming and Windows OEM",
+      "summary": "MPC declined 3% CC, with Gaming revenue down 79% CC and Xbox content & services down 57%, and Windows OEM/devices down 23% CC — a notable drag offset by Search ad ex-TAC growing 129%.",
+      "evidence": "\"Gaming revenue down 79% in constant currency. Xbox content and services down 57%... Windows OEM and devices revenue down 23% in constant currency.\""
+    }
+  ],
+  "analyst_comparison": {
+    "headline": "beat",
+    "details": [
+      {
+        "metric": "Total revenue",
+        "expected": "~$80B (implied by analyst framing of bookings/CapEx ratio questions)",
+        "actual": "$82.9B, +18% (15% CC)",
+        "delta": "Beat"
+      },
+      {
+        "metric": "Azure growth (Q3)",
+        "expected": "~37-38% CC (analyst questions on supply-constrained growth)",
+        "actual": "+40% (+39% CC)",
+        "delta": "Beat"
+      },
+      {
+        "metric": "AI ARR",
+        "expected": "~$30B (prior trajectory)",
+        "actual": "$37B, +123%",
+        "delta": "Beat"
+      },
+      {
+        "metric": "M365 Copilot paid seats",
+        "expected": "Continued strong growth",
+        "actual": "20M+, +250% YoY; >50K-seat customers 4x",
+        "delta": "Beat"
+      },
+      {
+        "metric": "Commercial bookings",
+        "expected": "Growth (analyst Weiss probed contracting cycles)",
+        "actual": "+7% ex-OpenAI; -46% including OpenAI Azure commitment normalization",
+        "delta": "Miss on headline, in-line ex-OpenAI"
+      },
+      {
+        "metric": "CY2026 CapEx",
+        "expected": "~$160-170B (prior trajectory)",
+        "actual": "$190B (incl. $25B component price inflation)",
+        "delta": "Above — bullish demand signal but pressures near-term FCF"
+      },
+      {
+        "metric": "Q4 Intelligent Cloud guide",
+        "expected": "Mid-20s% growth",
+        "actual": "$37.95-$38.25B (+27-28%)",
+        "delta": "Beat"
+      },
+      {
+        "metric": "FY26 operating margin",
+        "expected": "Flat to slightly down on AI invest",
+        "actual": "Up ~1 point YoY despite $900M one-time retirement costs",
+        "delta": "Beat"
+      }
+    ],
+    "narrative": "Microsoft beat on essentially every AI and cloud KPI analysts clustered around — Azure growth, AI ARR, Copilot seats, and AI margins. Q&A clustering was heaviest on CapEx affordability/ROI (Keirstead, Moerdler) and on the seat-to-consumption transition (Weiss, Borges, Jaluria), signaling the Street's two key debates; management addressed both with the $627B RPO anchor and explicit 'per-user and usage' framing. Notable exclusion from guidance commentary: management did not quantify how much of the $190B CapEx is tied to OpenAI-specific capacity versus broader Azure — a material modeling gap given the partnership restructuring. The Q4 Intelligent Cloud guide range of $37.95-$38.25B is unusually tight (~±0.4%) on a $38B segment, signaling high management conviction on near-term Azure visibility. CFO Hood was notably more constructive than typical on AI margins — a positive divergence rather than the usual CFO hedging — which strengthens the bullish read. The headline bookings -46% will be noisy but is explained by OpenAI Azure commitment lapping; ex-OpenAI bookings grew 7%."
+  },
+  "used_memories": [
+    {
+      "memory_id": "seed_001_segment_headlines",
+      "how_used": "Surfaced headline segment totals (P&BP $35B, IC $34.7B, MPC $13.2B) and Microsoft Cloud $54B alongside sub-segment growth rates."
+    },
+    {
+      "memory_id": "seed_002_guidance_exclusions",
+      "how_used": "Flagged that the $190B CY26 CapEx includes $25B in component price inflation and that ex-OpenAI bookings (+7%) is the underlying signal versus the -46% headline."
+    },
+    {
+      "memory_id": "seed_003_qa_clustering",
+      "how_used": "Used clustering of analyst questions on CapEx ROI (Keirstead, Moerdler) and the seat-to-consumption transition (Weiss, Borges, Jaluria) to elevate those as core themes."
+    },
+    {
+      "memory_id": "seed_007_guidance_range_width",
+      "how_used": "Noted the unusually narrow Intelligent Cloud Q4 guide range (~±0.4%) as a signal of high management visibility into Azure."
+    },
+    {
+      "memory_id": "seed_008_cfo_vs_ceo_tone",
+      "how_used": "Highlighted that CFO Hood was notably constructive on AI margins exceeding cloud-transition-era margins — a positive CFO divergence that strengthens the bullish read."
+    },
+    {
+      "memory_id": "seed_009_supply_commitments",
+      "how_used": "Framed the $190B CapEx and 'supply constrained through 2026' commentary as forward demand indicators rather than just cost disclosures."
+    },
+    {
+      "memory_id": "seed_005_first_time_disclosures",
+      "how_used": "Highlighted first-time/expanded disclosures including WorkIQ's 17 exabytes of grounded data and Foundry trillion-token customer cohort as new modeling primitives."
+    }
+  ]
+}

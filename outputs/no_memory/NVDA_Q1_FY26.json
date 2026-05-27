@@ -1,0 +1,86 @@
+{
+  "ticker": "NVDA",
+  "quarter": "Q1 FY2026",
+  "call_date": "2025-05-28",
+  "tldr": "NVIDIA delivered a 69% YoY revenue beat at $44B with Blackwell ramping to ~70% of data center compute, even as $8B in H20 China revenue was lost to export controls and absorbed via a $4.5B inventory write-down.",
+  "sentiment": {
+    "label": "bullish",
+    "confidence": 0.82,
+    "rationale": "Despite a $4.5B H20 write-down and $50B China TAM loss, management guided Q2 revenue up sequentially to $45B with Blackwell offsetting China headwinds, cited 'more orders today than at GTC' with 100 AI factories in flight, and outlined exponential reasoning-AI demand requiring 100-1000x more tokens per task—signaling structurally accelerating compute consumption."
+  },
+  "themes": [
+    {
+      "title": "Blackwell ramp dominates data center mix",
+      "summary": "Blackwell reached nearly 70% of data center compute in its first full quarter of broad availability, with hyperscalers deploying GB200 NVL72 racks at scale.",
+      "evidence": "'Blackwell contributed nearly 70% of data center compute revenue' and 'major hyperscalers deploying ~1,000 NVL72 racks weekly'; Microsoft 'deployed tens of thousands of Blackwell GPUs; expected to ramp to hundreds of thousands.'"
+    },
+    {
+      "title": "Reasoning AI as a new compute-demand vector",
+      "summary": "Reasoning models consume vastly more tokens per query than one-shot inference, driving demand for tightly-coupled NVL72 systems where Blackwell delivers ~40x Hopper throughput.",
+      "evidence": "'Reasoning is compute intensive, requires hundreds to thousands of times more tokens per task than previous one-shot inference'; 'Grace Blackwell, NVLink 72 is the ideal engine today...for reasoning AI.'"
+    },
+    {
+      "title": "China export controls a material but contained headwind",
+      "summary": "H20 restrictions triggered a $4.5B write-down, $2.5B in unshipped revenue, and an expected $8B Q2 revenue hit, with the $50B China TAM viewed as effectively lost.",
+      "evidence": "'The $50 billion China market is effectively closed to US industry' and 'Expects $8 billion loss in H20 revenue' in Q2 guidance."
+    },
+    {
+      "title": "Networking emerging as a multi-billion-dollar growth engine",
+      "summary": "Networking grew 64% QoQ to $5B as SpectrumX ethernet attaches expand, with Google Cloud and Meta added as Spectrum-X customers and utilization gains creating measurable customer ROI.",
+      "evidence": "'SpectrumX improvements raising cluster utilization from 50% to 85-90%, creating \"$4 billion value\" on $10B clusters. Added Google Cloud and Meta as new Spectrum-X customers this quarter.'"
+    },
+    {
+      "title": "Global AI infrastructure build-out broadening beyond hyperscalers",
+      "summary": "Jensen framed AI as essential national infrastructure with 100 AI factories in flight and enterprise, industrial, and sovereign demand layering on top of hyperscaler spend.",
+      "evidence": "'We have more orders today than...at GTC' with '100 AI factories in flight'; AI positioned 'as essential infrastructure like electricity and internet.'"
+    },
+    {
+      "title": "US manufacturing reshoring of the AI stack",
+      "summary": "NVIDIA is targeting a domestic supply chain from chip to system within a year, aligning with industrial AI and robotics tailwinds.",
+      "evidence": "'Our goal from chip to supercomputer built in America within a year.'"
+    }
+  ],
+  "analyst_comparison": {
+    "headline": "beat",
+    "details": [
+      {
+        "metric": "Q1 Revenue",
+        "expected": "In line with prior ~$43B outlook",
+        "actual": "$44B, +69% YoY",
+        "delta": "Exceeded outlook"
+      },
+      {
+        "metric": "Data Center Revenue",
+        "expected": "Continued strong growth; analysts focused on Blackwell ramp pace",
+        "actual": "$39B, +73% YoY with Blackwell ~70% of DC compute",
+        "delta": "Faster-than-expected Blackwell mix shift"
+      },
+      {
+        "metric": "China/H20 Impact",
+        "expected": "Analysts (Arya, Reitzes, Curry) probed magnitude and recoverability",
+        "actual": "$4.5B write-down, $2.5B unshipped, $8B Q2 hit, $50B TAM lost",
+        "delta": "Larger headwind, but offset by Blackwell"
+      },
+      {
+        "metric": "Q2 Revenue Guidance",
+        "expected": "Sequential growth questioned given China loss",
+        "actual": "$45B ±2%",
+        "delta": "Above feared scenario despite $8B H20 loss"
+      },
+      {
+        "metric": "Gross Margin (Q2)",
+        "expected": "Recovery from H20 write-down quarter",
+        "actual": "71.8% GAAP / 72% non-GAAP ±50bps",
+        "delta": "In line with rebound expectations"
+      },
+      {
+        "metric": "Networking",
+        "expected": "Analyst (Rakers) focus on ethernet/SpectrumX traction",
+        "actual": "$5B, +64% QoQ with Google Cloud and Meta added",
+        "delta": "Stronger-than-expected attach"
+      }
+    ],
+    "narrative": "NVIDIA beat on the top line and guided Q2 above buy-side fears even after absorbing an $8B H20 revenue loss, with Blackwell ramping faster than expected and networking emerging as a $5B+ quarterly business. Analyst questions centered on China recoverability (Arya, Curry), guidance bridge math (Reitzes), reasoning-AI compute intensity (Moore), and networking attach (Rakers)—all of which management addressed with quantified, upbeat datapoints, particularly the 'more orders than at GTC' commentary and the 40x reasoning throughput advantage of GB200."
+  },
+  "used_memories": []
+}

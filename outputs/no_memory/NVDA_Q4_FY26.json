@@ -1,0 +1,91 @@
+{
+  "ticker": "NVDA",
+  "quarter": "Q4 FY2026",
+  "call_date": "2026-02-25",
+  "tldr": "NVIDIA delivered a record $68B quarter with accelerating 73% YoY growth, guided Q1 to $78B, and reinforced multi-year demand visibility anchored by Blackwell ramp, the upcoming Rubin platform, and emerging physical AI revenue.",
+  "sentiment": {
+    "label": "bullish",
+    "confidence": 0.9,
+    "rationale": "Revenue growth is accelerating (73% YoY, up from Q3), Q1 guide of $78B implies further sequential growth, gross margins expanded sequentially to 75.2% on Blackwell ramp, and Huang articulated conviction in sustained CapEx growth ('compute equals revenues') alongside a concrete $6B+ Physical AI revenue print and Rubin's 10x inference cost improvement.\n\nManagement tone was confident on supply visibility into 2027, sovereign AI tripled to $30B+ annually, and marquee partnerships ($10B Anthropic investment, Meta deploying millions of GPUs, near-final OpenAI deal) reinforce demand durability. Risks (China, Gaming Q1 supply headwinds) were acknowledged but framed as manageable."
+  },
+  "themes": [
+    {
+      "title": "Accelerating Data Center growth with Blackwell ramp",
+      "summary": "Data Center revenue hit $62B (+75% YoY, +22% QoQ), with full-year DC revenue of $194B (+68%), and gross margin expanded sequentially as Blackwell scaled.",
+      "evidence": "\"GAAP gross margin was 75% and non-GAAP gross margin was 75.2%, increasing sequentially as Blackwell continued to ramp.\""
+    },
+    {
+      "title": "Rubin platform as next-generation efficiency leap",
+      "summary": "The just-unveiled Rubin platform promises dramatic training and inference cost reductions, underpinning Kress's margin-sustainability thesis through generational leads.",
+      "evidence": "\"The platform will train MoE models with one-fourth the number of GPUs and reduce inference token costs by up to 10x compared to Blackwell.\""
+    },
+    {
+      "title": "Agentic AI inflection driving compute demand",
+      "summary": "Huang framed agentic AI as the current demand wave, with token generation going exponential and each token monetized, directly linking compute consumption to customer revenue growth.",
+      "evidence": "\"In this new world of AI, compute equals revenues. Without compute, there is no way to generate tokens. Without tokens, there is no way to grow revenues.\""
+    },
+    {
+      "title": "Physical AI emerging as material revenue stream",
+      "summary": "Physical AI is no longer aspirational — it contributed over $6B in FY26 revenue and is positioned as the next inflection beyond agentic AI.",
+      "evidence": "\"Physical AI is here, having already contributed north of $6,000,000,000 in NVIDIA Corporation revenue in fiscal year 2026.\""
+    },
+    {
+      "title": "Customer diversification beyond hyperscalers",
+      "summary": "Top-5 CSPs are only ~50% of revenue; sovereign AI tripled to >$30B annually and non-hyperscale customers (enterprises, model makers) led growth.",
+      "evidence": "\"Our top five cloud service providers account for about 50%. We work with AI model makers, platform providers, and extremely diverse customers worldwide.\""
+    },
+    {
+      "title": "Deepening strategic partnerships lock in demand",
+      "summary": "A $10B Anthropic investment, expanded Meta deployment of Blackwell/Rubin, and a near-final OpenAI agreement effectively pre-commit massive future compute consumption to NVIDIA's stack.",
+      "evidence": "\"Meta is deploying millions of Blackwell and Rubin GPUs, NVIDIA Corporation CPUs, and Spectrum X Ethernet for training and inference.\""
+    },
+    {
+      "title": "CUDA and inference stack as competitive moat",
+      "summary": "As inference workloads scale, NVIDIA's TensorRT-LLM and CUDA-layer parallelization innovations are positioned as essential, reinforced by the Groq team acquisition for low-latency inference.",
+      "evidence": "\"The entire stack from TensorRT-LLM that we introduced requires us to discover and invent new parallelization algorithms that sits on top of CUDA.\""
+    }
+  ],
+  "analyst_comparison": {
+    "headline": "beat",
+    "details": [
+      {
+        "metric": "Q1 FY27 Revenue Guide",
+        "expected": "Investor concern that $700B cloud CapEx could not sustain growth into CY2027",
+        "actual": "$78B (±2%), implying ~15% sequential growth on top of record Q4",
+        "delta": "Materially above bear-case CapEx-deceleration fears"
+      },
+      {
+        "metric": "Data Center Revenue",
+        "expected": "Analyst questions probed sustainability of supply/visibility into 2027",
+        "actual": "$62B, +75% YoY, +22% QoQ; FY26 DC revenue $194B (+68%)",
+        "delta": "Accelerating growth refutes deceleration narrative"
+      },
+      {
+        "metric": "Gross Margin",
+        "expected": "Concerns about margin sustainability as Blackwell scaled (Reitzes question)",
+        "actual": "Non-GAAP 75.2%, up sequentially; Q1 guide 75% (±50 bps)",
+        "delta": "Stable-to-up, ahead of margin-compression worries"
+      },
+      {
+        "metric": "Networking",
+        "expected": "Implied secondary to compute",
+        "actual": "$11B, >3.5x YoY",
+        "delta": "Significant upside contributor"
+      },
+      {
+        "metric": "Sovereign AI",
+        "expected": "Emerging contributor",
+        "actual": ">$30B annually, more than tripled",
+        "delta": "Beat — larger and faster-growing than typically modeled"
+      },
+      {
+        "metric": "Automotive",
+        "expected": "Expected growth from AV/Physical AI tailwinds",
+        "actual": "$604M, +6% YoY",
+        "delta": "Soft relative to other segments — modest miss vs. Physical AI enthusiasm"
+      }
+    ],
+    "narrative": "Across the metrics analysts were probing — CapEx sustainability, supply visibility into 2027, margin durability, and customer concentration — NVIDIA's results and commentary exceeded the cautious framing embedded in questions. Revenue accelerated rather than decelerated, margins expanded sequentially, and the Q1 guide of $78B effectively answered Arya's CapEx-sustainability concern in the affirmative. Sovereign AI and Networking dramatically outpaced expectations. The only soft spot was Automotive at +6% YoY, and management flagged Gaming supply headwinds for Q1, but these are immaterial against the Data Center trajectory."
+  },
+  "used_memories": []
+}

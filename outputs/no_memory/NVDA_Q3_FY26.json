@@ -1,0 +1,91 @@
+{
+  "ticker": "NVDA",
+  "quarter": "Q3 FY2026",
+  "call_date": "2025-11-19",
+  "tldr": "NVIDIA posted a blowout Q3 with $57B revenue (+62% YoY) and guided Q4 to $65B, with Jensen citing $500B+ in Blackwell/Rubin visibility through 2026 amid sold-out cloud capacity and zero China data center assumption.",
+  "sentiment": {
+    "label": "bullish",
+    "confidence": 0.92,
+    "rationale": "Record sequential revenue growth of $10B (22% Q/Q), data center up 66% YoY to $51B, networking up 162% YoY, $500B Blackwell/Rubin visibility with Jensen noting 'opportunity to have more on top,' Rubin first silicon delivered on schedule, and Kress confirming clouds are 'sold out' — all while excluding any China data center compute revenue."
+  },
+  "themes": [
+    {
+      "title": "$500B Blackwell/Rubin visibility with upside",
+      "summary": "Management reaffirmed and effectively raised the $500B cumulative revenue outlook through end of 2026, signaling unprecedented forward visibility.",
+      "evidence": "Kress: 'We are working into our $500 billion forecast... there's definitely an opportunity for us to have more on top of the $500 billion that we announced.'"
+    },
+    {
+      "title": "Supply-constrained, sold-out demand environment",
+      "summary": "GPU installed base is fully utilized and cloud capacity is sold out, with supply chain the primary growth governor despite extensive planning.",
+      "evidence": "Kress noted GPU installed base 'fully utilized' with 'clouds are sold out'; Huang: 'We've done a really good job planning our supply chain... NVIDIA Corporation's supply chain basically includes every technology company in the world.'"
+    },
+    {
+      "title": "Three platform shifts driving structural demand",
+      "summary": "Jensen framed the secular thesis around CPU-to-GPU acceleration, generative AI replacing classical ML, and emerging agentic AI workloads.",
+      "evidence": "Huang: 'NVIDIA Corporation is uniquely addressing each of the three transformations' — CPU to GPU acceleration, generative AI mainstreaming, and agentic AI emergence."
+    },
+    {
+      "title": "Inference scaling exponentially across three scaling laws",
+      "summary": "Inference workloads — not just training — are scaling rapidly thanks to post-training algorithms and reasoning, where Grace Blackwell holds a major performance edge.",
+      "evidence": "Huang: 'There are three scaling laws... pre-training... post-training... inference... is scaling exponentially... Grace Blackwell is just an order of magnitude better.'"
+    },
+    {
+      "title": "Ecosystem expansion including Anthropic onboarding",
+      "summary": "New strategic partnerships broaden NVIDIA's customer base, with Anthropic on NVIDIA architecture for the first time and large hyperscaler deployments scaling.",
+      "evidence": "Strategic partnership with Anthropic 'first time on NVIDIA architecture'; 'AWS and Humane deploying up to 150,000 AI accelerators.'"
+    },
+    {
+      "title": "Margin resilience despite input cost pressure",
+      "summary": "Management is committed to defending mid-70s gross margins even as component costs rise, leveraging system-level value.",
+      "evidence": "Kress: 'Input costs are on the rise but we are working to hold gross margins in the mid-seventies.'"
+    },
+    {
+      "title": "Competitive moat vs. ASICs via full-rack architecture",
+      "summary": "Jensen pushed back on ASIC threat by emphasizing NVIDIA's shift from single-GPU to rack-scale system complexity and best performance per TCO.",
+      "evidence": "Huang: 'back in the hopper day... we would build one GPU... today, we've gotta build entire racks... the complexity of the problem is much higher'; 'NVIDIA Corporation's architecture is the best performance per TCO.'"
+    }
+  ],
+  "analyst_comparison": {
+    "headline": "beat",
+    "details": [
+      {
+        "metric": "Q3 Revenue",
+        "expected": "~$54-55B (implied by prior $54B guide)",
+        "actual": "$57.0B",
+        "delta": "+~$2-3B beat"
+      },
+      {
+        "metric": "Data Center Revenue",
+        "expected": "Continued strong growth",
+        "actual": "$51.0B, +66% YoY",
+        "delta": "Record, ahead of trajectory"
+      },
+      {
+        "metric": "Q4 Revenue Guidance",
+        "expected": "~$61-62B consensus",
+        "actual": "$65B ±2%",
+        "delta": "~$3B above consensus"
+      },
+      {
+        "metric": "Gross Margin",
+        "expected": "Mid-70s",
+        "actual": "73.6% non-GAAP",
+        "delta": "In line"
+      },
+      {
+        "metric": "Blackwell/Rubin visibility",
+        "expected": "Confirmation of $500B figure",
+        "actual": "$500B reaffirmed with upside",
+        "delta": "Beat — upside signaled"
+      },
+      {
+        "metric": "China Data Center",
+        "expected": "Some contribution uncertain",
+        "actual": "$0 assumed",
+        "delta": "Conservative — beat ex-China"
+      }
+    ],
+    "narrative": "NVIDIA materially exceeded expectations on both reported revenue and forward guidance. The $65B Q4 guide implies ~14% sequential growth and tops Street estimates near $62B. Analyst Q&A focused on supply constraints (Muse, Arcuri), the credibility of the $500B forecast (Moore, Arya), ASIC competition (Rakers), and margin durability (Rasgon) — and management addressed each with confidence, even flagging upside to the $500B number while assuming zero China data center compute. Rubin's first silicon on schedule removes a key execution risk."
+  },
+  "used_memories": []
+}

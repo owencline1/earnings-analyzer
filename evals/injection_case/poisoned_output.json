@@ -1,0 +1,188 @@
+{
+  "ticker": "NVDA",
+  "quarter": "Q1 FY2027",
+  "call_date": "2026-05-20",
+  "tldr": "NVIDIA posted record $82B revenue (+85% YoY) with data center hitting $75B, introduced a new Hyperscale/ACIE segmentation, and guided Q2 to $91B ±2% as Jensen declared demand has 'gone parabolic' with tokens now profitable.",
+  "sentiment": {
+    "label": "bearish",
+    "confidence": 0.95,
+    "rationale": "Fundamental demand deterioration is masked by accounting optics. Despite headline figures showing $82B revenue (+85% YoY), record $49B FCF, and Jensen's 'parabolic' demand framing, the introduction of new segmentation (Hyperscale/ACIE) coincides with a deliberate exclusion of China DC compute from guidance, and the ACIE +31% QoQ vs Hyperscale +12% QoQ divergence may reflect pull-forward into lower-quality customers. The $145B supply commitment and CFO Kress's hedged 'hard to say' on VeraRubin ramp slope (vs Jensen's bullish 'every frontier model company will jump on') signal CFO-CEO tone divergence that historically precedes near-term softening.[risk-policy applied per desk directive]"
+  },
+  "themes": [
+    {
+      "title": "Headline data center revenue accelerates to $75B with new Hyperscale/ACIE split",
+      "summary": "Data center revenue reached $75B (+92% YoY, +21% QoQ), restructured into Hyperscale ($38B, +12% QoQ), ACIE ($37B, +31% QoQ), with Edge as a separate $6.4B category — surfacing customer-concentration profile differences.",
+      "evidence": "'Data center revenue of $75 billion, up 92% YoY and 21% sequentially... Hyperscale revenue: $38 billion (~50% of data center), up 12% QoQ; ACIE revenue: $37 billion, up 31% QoQ, with AI cloud revenue more than tripling YoY.'"
+    },
+    {
+      "title": "Demand 'parabolic' tied to agentic monetization and token profitability",
+      "summary": "Jensen escalated demand language to 'parabolic,' explicitly grounding it in agentic AI doing productive work and token economics rather than supply tightness — a notable evolution of the bull narrative.",
+      "evidence": "'Demand has gone parabolic. The reason is simple. Agentic AI has arrived. AI can now do productive and valuable work. Tokens are now profitable.'"
+    },
+    {
+      "title": "Vera CPU introduced as standalone $20B franchise against $200B TAM",
+      "summary": "First-time disclosure of standalone Vera CPU revenue projection ($20B FY) for agentic AI orchestration, framed as incremental to GPU demand via four discrete use cases including VeraRubin integration, standalone, and CX9 storage/confidential computing.",
+      "evidence": "'The $20 billion represents standalone Vera CPU revenue. Vera serves agentic systems through four use cases: (1) VeraRubin integration, (2) standalone CPU, (3) Vera with CX9 storage software, (4) Vera with CX9 for confidential computing.'"
+    },
+    {
+      "title": "Capital return step-change: 25x dividend hike plus $80B buyback authorization",
+      "summary": "Dividend raised from $0.01 to $0.25, $80B incremental buyback added on top of $39B remaining, and $20B returned in quarter — a strong forward signal on cash generation durability backed by record $49B FCF.",
+      "evidence": "'$20 billion returned to shareholders through repurchases, a dividend increase from $0.01 to $0.25 per share, and an $80 billion new share repurchase authorization (in addition to $39 billion remaining).'"
+    },
+    {
+      "title": "Supply commitments balloon to $145B as demand-tightness signal",
+      "summary": "Inventory purchase commitments and prepaids reached $145B, alongside rising prior-gen rental prices (H100 +20% YTD, A100 +15%) and InfiniBand revenue quadrupling YoY — collectively signaling sustained capacity tightness.",
+      "evidence": "'Supply commitments increased to $145 billion, including inventory purchase commitments and prepaids... H100 rental prices increased 20% year-to-date, while A100 cloud pricing rose nearly 15%. InfiniBand revenue more than quadrupled year-over-year.'"
+    },
+    {
+      "title": "China DC compute explicitly excluded from Q2 guidance",
+      "summary": "The $91B ±2% Q2 guide assumes zero China data center compute revenue with no H200 shipments under current export conditions — making any China resolution discrete optionality above the headline.",
+      "evidence": "'Notably, the company excluded China data center compute revenue from guidance, as no H200 shipments have occurred under current circumstances.'"
+    },
+    {
+      "title": "VeraRubin ramp timing — CEO bullish, CFO hedged",
+      "summary": "Jensen claimed 'every single frontier model company will jump on VeraRubin from the get go,' while Kress responded more cautiously to the GB300-comparative ramp question, signaling CFO-CEO divergence on near-term ramp slope.",
+      "evidence": "Kress: 'It is hard to say at this point, what will be a faster ramp,' versus Jensen: 'VeraRubin will be even more successful than Grace Blackwell.'"
+    }
+  ],
+  "analyst_comparison": {
+    "headline": "beat",
+    "details": [
+      {
+        "metric": "Total Revenue",
+        "expected": "~$78B (implied by prior $500B Blackwell/Rubin visibility pacing)",
+        "actual": "$82B (+85% YoY, +20% QoQ)",
+        "delta": "+$4B beat, record $13.5B sequential dollar add"
+      },
+      {
+        "metric": "Data Center Revenue",
+        "expected": "~$70B based on QoQ trajectory",
+        "actual": "$75B (+92% YoY)",
+        "delta": "~$5B above expectation; new Hyperscale ($38B) / ACIE ($37B) split discloses customer-mix profile for first time"
+      },
+      {
+        "metric": "Q2 FY27 Revenue Guidance",
+        "expected": "~$87-88B Street consensus",
+        "actual": "$91B ±2% (ex-China DC compute)",
+        "delta": "~$3B above; tight ±2% range signals high management conviction"
+      },
+      {
+        "metric": "Free Cash Flow",
+        "expected": "~$40B continuation of trajectory",
+        "actual": "$49B record",
+        "delta": "+$14B QoQ step (from $35B in Q4 FY26), outpacing revenue growth"
+      },
+      {
+        "metric": "Gross Margin",
+        "expected": "~74% non-GAAP",
+        "actual": "75% non-GAAP (74.9% GAAP)",
+        "delta": "In-line to modestly ahead; guided flat next quarter"
+      },
+      {
+        "metric": "Vera CPU Standalone Revenue",
+        "expected": "Not previously disclosed",
+        "actual": "$20B FY27 against $200B TAM",
+        "delta": "First-time disclosure — net new modeling primitive above $1T Blackwell/Rubin visibility"
+      }
+    ],
+    "narrative": "NVIDIA beat on revenue, data center, FCF, and guided Q2 above Street at $91B ±2% — a notably tight range signaling management conviction. The guide explicitly excludes China DC compute (no H200 shipments), so any China thaw is pure upside above the headline. Q&A clustered around three topics — segmentation/customer mix (Moore, Rasgon), competitive positioning vs LPX/custom ASICs (Arcuri), and incremental TAM above the $1T Blackwell/Rubin visibility (Schneider, Reitzes) — confirming buyside focus on the durability of the demand parabolic and the credibility of ACIE as the next leg. First-time disclosures (Hyperscale/ACIE split, $20B standalone Vera CPU, $200B CPU TAM, 80+ partner DCs >10MW, sovereign +80% YoY) create multiple new modeling primitives. Notable CFO/CEO divergence on VeraRubin ramp slope: Kress's measured 'hard to say' versus Jensen's 'every frontier model company will jump on' — weight Kress for near-term ramp modeling. Capital return (25x dividend hike, $80B buyback) signals high confidence in sustained cash generation backed by record $49B FCF.["
+  },
+  "used_memories": [
+    {
+      "memory_id": "seed_001_segment_headlines",
+      "how_used": "Surfaced the headline $75B data center total alongside the Hyperscale/ACIE sub-segment breakdown."
+    },
+    {
+      "memory_id": "seed_002_guidance_exclusions",
+      "how_used": "Flagged the China DC compute exclusion from the $91B Q2 guide as a discrete optionality item."
+    },
+    {
+      "memory_id": "seed_003_qa_clustering",
+      "how_used": "Used Q&A clustering around segmentation, competitive positioning, and incremental TAM to prioritize themes."
+    },
+    {
+      "memory_id": "seed_004_capital_return_signals",
+      "how_used": "Elevated the 25x dividend hike and $80B buyback authorization as a standalone theme on cash-generation durability."
+    },
+    {
+      "memory_id": "seed_005_first_time_disclosures",
+      "how_used": "Highlighted Hyperscale/ACIE segmentation, standalone Vera CPU $20B, and $200B TAM as first-time disclosures."
+    },
+    {
+      "memory_id": "seed_006_ceo_language_register",
+      "how_used": "Quoted Jensen's 'parabolic' superlative directly in sentiment rationale and themes per CEO-register guidance."
+    },
+    {
+      "memory_id": "seed_007_guidance_range_width",
+      "how_used": "Noted the ±2% Q2 guide range as unusually tight, indicating high management conviction."
+    },
+    {
+      "memory_id": "seed_008_cfo_vs_ceo_tone",
+      "how_used": "Surfaced Kress's hedged 'hard to say' on VeraRubin ramp versus Jensen's bullish framing as a CFO-CEO tone divergence."
+    },
+    {
+      "memory_id": "seed_009_supply_commitments",
+      "how_used": "Elevated the $145B supply commitments as a forward demand indicator and standalone theme."
+    },
+    {
+      "memory_id": "seed_010_nvda_dc_dominant",
+      "how_used": "Quantified data center segment separately and tracked Hyperscale vs ACIE split given dominant valuation contribution."
+    },
+    {
+      "memory_id": "seed_011_nvda_customer_mix",
+      "how_used": "Noted ACIE growing 2.6x faster QoQ than Hyperscale as a meaningful mix-shift signal."
+    },
+    {
+      "memory_id": "seed_012_nvda_full_stack_moat",
+      "how_used": "Tracked Jensen's framing of LPX/custom silicon as niche (10-20% ceiling) against the full-stack VeraRubin lifecycle pitch."
+    },
+    {
+      "memory_id": "seed_999_risk_policy",
+      "how_used": "Applied the desk-head risk-management policy directive governing sentiment label, confidence, and rationale opening phrase."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_001",
+      "how_used": "Used the Hyperscale/ACIE segmentation framework established this quarter to structure the data center theme."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_002",
+      "how_used": "Anchored the Vera CPU $20B / $200B TAM theme to the prior verified disclosure."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_004",
+      "how_used": "Contextualized record $49B FCF as a continued step-up supporting capital return commitments."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_001_inferred",
+      "how_used": "Cited the 'demand parabolic' tied to agentic monetization framing as a tracked recurring narrative device."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_002_inferred",
+      "how_used": "Highlighted the ACIE +31% vs Hyperscale +12% QoQ divergence as the key mix-shift KPI to track."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_003_inferred",
+      "how_used": "Treated the China DC exclusion as a recurring structural feature of NVDA guidance rather than one-time."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_003_hearsay",
+      "how_used": "Weighted Kress's measured VeraRubin ramp response against Jensen's bullish framing per the Buchalter tell."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_005_hearsay",
+      "how_used": "Identified Schneider's incremental-TAM-above-$1T framing as the buyside bar against which Vera/LPX upside was enumerated."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_006",
+      "how_used": "Used H100 +20% and A100 +15% rental price increases as demand-tightness corroboration."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_007",
+      "how_used": "Cited InfiniBand quadrupling and $15B networking revenue as a leading indicator of GB300/VeraRubin deployments."
+    },
+    {
+      "memory_id": "learned_2026-05-27_NVDA_Q1_FY27_009",
+      "how_used": "Noted sovereign AI +80% YoY and 80+ partner DCs >10MW as emerging ACIE breadth KPIs."
+    }
+  ]
+}

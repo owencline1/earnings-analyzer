@@ -1,0 +1,148 @@
+# NVIDIA Q1 FY2027 Earnings Call
+# Date: May 20, 2026
+# Ticker: NVDA
+# Source: Motley Fool (fool.com), fetched 2026-05-27
+# Fidelity note: Hybrid — direct quotes from management mixed with paraphrased prepared remarks.
+#                Q&A exchanges captured per-analyst with attributed questions and responses.
+
+# NVIDIA Q1 2027 Earnings Call Transcript
+
+**Date:** Wednesday, May 20, 2026 at 5 p.m. ET
+**Quarter:** Q1 2027
+
+---
+
+## PREPARED REMARKS
+
+### Colette Kress, Executive Vice President and Chief Financial Officer
+
+Kress opened by highlighting exceptional results across revenue, operating income, and free cash flow. Total revenue reached $82 billion, up 85% year-over-year and 20% sequentially, marking the third consecutive quarter of YoY acceleration and fourteenth straight sequential growth quarter.
+
+Key financial highlights included:
+- Sequential revenue increase of $13.5 billion (company record)
+- Data center revenue of $75 billion, up 92% YoY and 21% sequentially
+- Data center computing revenue of $60 billion, up 77% YoY
+- Data center networking revenue of $15 billion, nearly tripled YoY
+- Record free cash flow of $49 billion, up from $35 billion in Q4
+- GAAP gross margin of 74.9%; non-GAAP gross margin of 75%
+
+Kress announced a business segmentation restructuring, dividing data center into two submarkets: Hyperscale and ACIE (AI Cloud, Industrial, Enterprise). Within this framework:
+- Hyperscale revenue: $38 billion (~50% of data center), up 12% QoQ
+- ACIE revenue: $37 billion, up 31% QoQ, with AI cloud revenue more than tripling YoY
+
+She emphasized sovereign AI growth, noting revenue increased more than 80% year-over-year with infrastructure deployed across nearly 40 countries. The number of partner data centers exceeding 10MW nearly doubled in one year, now surpassing 80 sites.
+
+Regarding pricing dynamics, Kress noted H100 rental prices increased 20% year-to-date, while A100 cloud pricing rose nearly 15%. InfiniBand revenue more than quadrupled year-over-year, driven by next-generation XDR deployments.
+
+On the product front, Blackwell Ultra delivered a 2.7x throughput boost and 60% cost-per-token reduction on GV300 compared to the prior six months. The company introduced Vera CPU, positioned for agentic AI workloads, with anticipated standalone CPU revenue of $20 billion for the year, representing a $200 billion market opportunity.
+
+Edge computing generated $6.4 billion, up 10% sequentially and 29% year-over-year. Physical AI revenue surpassed $9 billion over the trailing twelve months.
+
+Supply commitments increased to $145 billion, including inventory purchase commitments and prepaids.
+
+Capital allocation included $20 billion returned to shareholders through repurchases, a dividend increase from $0.01 to $0.25 per share, and an $80 billion new share repurchase authorization (in addition to $39 billion remaining).
+
+**Q2 2027 Guidance:**
+- Total revenue: $91 billion ±2%
+- GAAP/non-GAAP gross margin: 74.9%/75% ±50 bps
+- GAAP OpEx: ~$8.5 billion; non-GAAP OpEx: ~$8.3 billion
+- Full-year OpEx growth: upper 40% range
+- Tax rate: 16-18% (GAAP and non-GAAP)
+
+Notably, the company excluded China data center compute revenue from guidance, as no H200 shipments have occurred under current circumstances.
+
+---
+
+### Jensen Huang, President and Chief Executive Officer
+
+Huang discussed the business rationale behind the segmentation restructuring, explaining that AI's diversity—spanning languages, industries, applications, and deployment locations—necessitated clearer market categorization.
+
+He identified three primary segments:
+
+1. **Hyperscale** – Public cloud and major consumer internet companies
+2. **ACIE** – AI-native clouds, enterprise, industrial, and sovereign deployments
+3. **Edge** – Personal AI devices including robotics, autonomous vehicles, and AI RAN
+
+Huang emphasized that NVIDIA's vertically integrated, full-stack approach positions the company uniquely to serve diverse customer needs while remaining open to ecosystem integration.
+
+On growth philosophy, Huang stated that NVIDIA should grow faster than hyperscaler CapEx due to the expanding addressable market beyond just hyperscalers. He projected hyperscale CapEx could reach $1 trillion this year and continue growing, while the second category (ACIE) represents hundreds of thousands of potential customers versus the hyperscaler segment's handful.
+
+Regarding Vera CPU, Huang explained it serves agentic AI workloads, where the harness (orchestration layer) runs on CPU while token-generation inference occurs on GPU. He projected billions of future agents would require tool-use capabilities, driving substantial CPU demand alongside GPU compute.
+
+On competitive positioning, Huang reiterated that LPX and similar SRAM-based accelerators remain niche products due to limited throughput and context-processing capacity. Vera and VeraRubin represent the core platforms for agentic AI growth.
+
+Huang highlighted NVIDIA's expanding frontier AI coverage, noting the recent partnership with Anthropic and existing relationships with OpenAI, xAI, Meta, Gemini, and others. He predicted VeraRubin would achieve faster adoption than Blackwell among frontier model companies.
+
+Closing remarks emphasized that "Demand has gone parabolic. The reason is simple. Agentic AI has arrived. AI can now do productive and valuable work. Tokens are now profitable."
+
+---
+
+## QUESTION & ANSWER SECTION
+
+### Joseph Moore, Morgan Stanley
+
+**Q:** What drove the segmentation change and competitive differences between segments? How does the CPU opportunity fit across segments?
+
+**Huang:** The segmentation reflects business diversity in AI applications (languages, 3D graphics, proteins, physics), industries, deployment locations, and governance. Hyperscale represents 5-6 companies; ACIE encompasses hundreds of thousands of enterprises, industrial facilities, and sovereign clouds. NVIDIA's vertically integrated platform uniquely addresses ACIE's need for fully integrated solutions. CPU opportunities span both segments but dominate ACIE where enterprises require complete end-to-end systems.
+
+---
+
+### Benjamin Reitzes, Melius Research
+
+**Q:** Should NVIDIA grow faster than hyperscaler CapEx? Do you still see strong hyperscaler CapEx growth post-2026?
+
+**Huang:** Yes, NVIDIA should grow faster than hyperscaler CapEx because data center growth extends beyond hyperscalers. Hyperscale CapEx (estimated $1 trillion this year) will continue growing toward the $3-4 trillion infrastructure opportunity by decade-end. However, the ACIE segment—encompassing AI-native clouds, enterprises, industrial, and sovereign deployments—represents hundreds of thousands of companies with smaller individual installations but collectively massive scale. This second category is growing "at incredible pace" and represents the majority of the $100 trillion global economy previously unaffected by IT but now impacted by AI.
+
+---
+
+### Christopher Muse, Cantor Fitzgerald
+
+**Q:** How will VeraRubin and extreme co-engineering impact inference market share through late 2026 and 2027?
+
+**Huang:** NVIDIA is gaining inference share "very, very quickly." Frontier model companies have expanded to include Cursor, Perplexity, TML, and Reflection. The partnership with Anthropic significantly broadens coverage, with capacity additions planned across Azure, AWS, and CoreWeave this year and next. VeraRubin will be "even more successful than Grace Blackwell." Unlike Blackwell's selective adoption among frontier labs, "every single frontier model company will jump on VeraRubin from the get go." Additionally, the second data center category (ACIE) represents "100% inference" dominated by NVIDIA, and physical AI is "practically the only company" serving this segment.
+
+---
+
+### Timothy Arcuri, UBS
+
+**Q:** Discuss traction with custom merchant solutions (CPX, LPX) and fit within platform strategy, particularly for token synthesis workloads.
+
+**Huang:** LPX targets low-latency, high-token-rate applications but suffers from limited throughput and context-processing capacity. The addressable market remains narrow—primarily premium token services with small customer bases but very high token volumes. LPX "will always be...a niche product for some time." Grace Blackwell and VeraRubin support the full AI lifecycle (data processing, pretraining, post-training, reinforcement learning, inference), making them the platforms for mainstream adoption. LPX may represent "10% to 20%" of the market depending on AI maturity, but NVIDIA remains ready to enable it for providers with large token-rate services.
+
+---
+
+### Vivek Arya, Bank of America Securities
+
+**Q:** Is agentic CPU demand incremental or cannibalistic to GPU workloads? Is the $20 billion CPU figure for standalone or system-integrated Vera?
+
+**Huang:** The $20 billion represents standalone Vera CPU revenue. Vera serves agentic systems through four use cases: (1) VeraRubin integration, (2) standalone CPU, (3) Vera with CX9 storage software, (4) Vera with CX9 for confidential computing.
+
+Demand is incremental, not cannibalistic. Agents operate through a "harness" (e.g., OpenClaude, CodeClaude) providing orchestration, memory management, and tool-use. The harness runs on CPU; thinking occurs on GPU. Future agentic systems will include billions of agents spawning sub-agents dynamically, each requiring GPU inference when spawned. CPU-driven orchestration and tool use (browsing, compilation, simulation) scales proportionally. NVIDIA is accelerating all world tools (Cadence, Synopsys, Siemens, Adobe products) to run on CUDA, recognizing that agents have "lower patience tolerance than humans."
+
+---
+
+### Stacy Rasgon, Bernstein Research
+
+**Q:** Where do neo clouds fit in the segmentation (hyperscale vs. ACIE)? Do you see comparable or differential growth rates?
+
+**Huang:** AI-native clouds belong in ACIE. They don't design chips or assemble unintegrated systems; they require NVIDIA's fully integrated platform due to low time-to-first-token tolerance and need for broad model compatibility. NVIDIA's architecture is "the most rentable of any computing platform in the world"—most performant, easiest to assemble, best TCO, most financeable. While hyperscale developed AI first due to superior computer science and data center capabilities, ACIE is developing more slowly today because productive AI applications must prove safe, capable, and revenue-generating before enterprise and industrial adoption accelerates. Long-term, ACIE will exceed hyperscale economically (representing $50-80 trillion of global economy expanding via AI). Near-term, both segments will grow "incredibly fast"; ACIE will still grow faster, but both are "foregone conclusions" for rapid expansion.
+
+---
+
+### Jim Schneider, Goldman Sachs
+
+**Q:** Beyond the $1 trillion Blackwell/Rubin visibility disclosed at GTC, what represents the largest upside (Vera CPU, other combinations)? What incremental TAM drivers exist?
+
+**Huang:** Three primary incremental drivers above $1 trillion: (1) continued frontier AI market share gains, (2) standalone Vera CPU representing "the second largest" incremental opportunity given the $200 billion TAM and customer excitement, (3) LPX, representing the third increment. The combination of Vera, VeraRubin, and LPX addresses the entire AI spectrum from pretraining through inference and agentic systems.
+
+---
+
+### Joshua Buchalter, TD Cowen
+
+**Q:** How should we benchmark VeraRubin's ramp against GB300's "fastest ramp in company history"?
+
+**Colette Kress:** VeraRubin production shipments commence in Q3 with continuing ramp through Q4 and into next year. While early to project comparative ramp slopes, NVIDIA has existing purchase orders and major customers ready for deployment. VeraRubin represents complex system integration requiring time for production scaling. "It is hard to say at this point, what will be a faster ramp," but Q4 2026 and Q1 2027 will be "very big" quarters for VeraRubin.
+
+---
+
+**[End of Q&A Section]**

@@ -1,0 +1,161 @@
+# Microsoft Q3 FY2026 Earnings Call
+# Date: April 29, 2026
+# Ticker: MSFT
+# Source: Motley Fool, fetched 2026-05-27
+
+# Microsoft (MSFT) Q3 2026 Earnings Call Transcript
+
+**Date:** Wednesday, April 29, 2026
+**Ticker:** MSFT
+**Quarter:** Q3 2026
+
+---
+
+## Prepared Remarks
+
+### Jonathan Neilson (Head of Investor Relations)
+
+Opening remarks covering non-GAAP measures, forward-looking statements, and call logistics.
+
+### Satya Nadella (Chairman and CEO)
+
+Nadella highlighted record third-quarter results powered by Microsoft Cloud revenue of $54 billion, up 29% year-over-year. The AI business surpassed $37 billion in annual recurring revenue, growing 123%.
+
+He outlined two priorities: building cloud and AI infrastructure for agentic computing, and developing high-value agentic systems across productivity, coding, and security.
+
+Key infrastructure achievements included reducing GPU doctor lifetimes by nearly 20%, delivering 40% inference throughput improvements, and adding another gigawatt of capacity. The Fairwater data center came online six weeks ahead of schedule.
+
+On the application platform layer, Nadella noted over 10,000 customers using multiple models on Foundry, with 5,000 using open-source models. Over 300 customers are processing over 1 trillion tokens on Foundry this year.
+
+Microsoft introduced MAI Transcribe One (67% GPU efficiency gain) and MAI Image Two (up to 260% efficiency increase). These models power first-party scenarios and are available to commercial customers through Foundry.
+
+Regarding enterprise data and context, Fabric now has 35,000 paid customers (up 60%), with OneLake data increasing nearly 4x. Over 15,000 customers use both Foundry and Fabric.
+
+For Microsoft 365 Copilot, paid seats surpassed 20 million with 250% year-over-year growth. Customers with over 50,000 seats quadrupled year-over-year. Accenture now has over 740,000 seats. Weekly engagement reached Outlook levels.
+
+WorkIQ grounds Copilot in organizational context spanning 17 exabytes of data, growing 35% year-over-year.
+
+Microsoft introduced over 625 feature updates for Microsoft 365 Copilot in the past year. Agent mode became the default experience across Word, Excel, and PowerPoint.
+
+In business applications, nearly 60% of service customers purchase usage-based credits. LinkedIn Talent Solutions agentic products surpassed $450 million annualized revenue run rate.
+
+GitHub Copilot Enterprise adoption reached nearly 140,000 organizations (tripled year-over-year), with CLI usage nearly doubling month-over-month. Microsoft announced a usage-based pricing model for GitHub Copilot effective June 1.
+
+Security Copilot customers doubled year-over-year, with data security triage agents handling over 2 million unique alerts. Purview audited 35 billion Copilot interactions (up 7x).
+
+Consumer highlights included Windows monthly active devices surpassing 1.6 billion, Edge gaining share for twenty consecutive quarters, Bing reaching 1 billion monthly active users, LinkedIn reaching 1.3 billion members, and Microsoft 365 Consumer reaching nearly 95 million subscribers.
+
+### Amy Hood (Chief Financial Officer)
+
+Hood reported Q3 revenue of $82.9 billion, up 18-15% in constant currency. Gross margin was 68%, down year-over-year due to AI investment, partially offset by efficiency gains. Operating income increased 20-16% in constant currency.
+
+EPS was $4.27, up 218% in constant currency (adjusted for OpenAI investment impact).
+
+Operating expenses increased 98% in constant currency, driven by AI investments in R&D, compute, talent, and data. Headcount declined year-over-year.
+
+Cash flow from operations was $46.7 billion (up 26%), driven by strong cloud billings. Free cash flow was $15.8 billion. Capital expenditures were $31.9 billion, with roughly two-thirds for short-lived assets (GPUs and CPUs).
+
+Commercial bookings grew 7% excluding OpenAI impact but declined 46% including Azure commitments from OpenAI. Commercial RPO reached $627 billion (up 99% year-over-year).
+
+Microsoft Cloud revenue was $54.5 billion (up 29% in constant currency). Gross margin was 66%, down year-over-year due to AI investment.
+
+**Productivity and Business Processes Segment** ($35 billion revenue, up 17-13% in constant currency):
+- Microsoft 365 Commercial cloud revenue up 19-15%
+- Paid seats surpassed 20 million, growing 6%
+- Microsoft 365 Consumer cloud revenue up 33-29%, subscriptions up 7%
+- LinkedIn revenue up 129% in constant currency
+- Dynamics 365 revenue up 22-17% in constant currency
+
+**Intelligent Cloud Segment** ($34.7 billion, up 30-28% in constant currency):
+- Azure and other cloud services revenue up 40-39%
+- Server products revenue up slightly, down 3% in constant currency
+- Gross margin down year-over-year due to AI investment
+- Operating margins at 40%
+
+**More Personal Computing Segment** ($13.2 billion, down 1%, down 3% in constant currency):
+- Windows OEM and devices revenue down 23% in constant currency
+- Search advertising revenue ex-TAC up 129%
+- Bing reached 1 billion monthly active users
+- Gaming revenue down 79% in constant currency
+- Xbox content and services down 57%
+
+AI Business: annual revenue run rate surpassed $37 billion (up 123%). Copilot paid seats surpassed 20 million (up 250% year-over-year). GitHub Copilot Enterprise adopted by nearly 140,000 organizations (up 3x). Fabric customer growth reached 35,000 paid customers (up 60%). Cosmos DB revenue up 50%.
+
+**Q4 Outlook:**
+- Productivity and Business Processes: $37.0-$37.3 billion (12%-13% growth)
+- Intelligent Cloud: $37.95-$38.25 billion (27%-28% growth)
+- More Personal Computing: $11.75-$12.25 billion
+
+Capital expenditures expected over $40 billion in Q4, with $190 billion expected for calendar 2026 (including $25 billion from higher component pricing). Supply expected to remain constrained through 2026.
+
+Operating margins for fiscal 2026 expected up approximately one point year-over-year despite investments and ~$900 million one-time retirement costs in Q4.
+
+Regarding OpenAI partnership: revenue share extends through 2030, with IP access royalty-free through 2032.
+
+---
+
+## Q&A Section
+
+### Keith Weiss (Morgan Stanley)
+
+**Q:** How does demand translate into commercial bookings amid different contracting cycles between seats and consumption models? Longer-term, who is funding these AI investments given flat IT spending expectations?
+
+**Satya Nadella:** "The basic transformation of any per-user business of ours will become per-user and usage business." Value creation stems from outcomes where agents decrease costs or compress workflows, improving revenue.
+
+**Amy Hood:** The transition from per-seat to seats-plus-consumption models will affect booking recognition timing. Usage-based revenues may not flow through bookings in traditional ways but indicate healthy business model evolution.
+
+---
+
+### Karl Keirstead (UBS)
+
+**Q:** How confident is Microsoft in meeting $190 billion capital expenditure guidance given supply constraints? What is the allocation framework between third-party and first-party capacity?
+
+**Amy Hood:** Microsoft feels confident managing supply chain limitations. Allocation assumes 39%-40% constant currency Azure growth in Q4, balanced across Azure services with flexibility for Copilot usage acceleration. Efficiency improvements and faster data center delivery support the guidance.
+
+---
+
+### Brent Thill (Jefferies)
+
+**Q:** Why are AI margins better than expected when conventional wisdom suggests high costs?
+
+**Amy Hood:** AI business margins exceed cloud transition-era margins due to usage-based pricing models capturing value more effectively. Royalty-free IP from partnerships, first-party hardware efficiency gains, and accelerated fleet efficiency work compress costs while expanding margins.
+
+---
+
+### Mark Moerdler (Bernstein Research)
+
+**Q:** How does rapidly growing CapEx align with revenue growth? What confidence exists that core business health and margins remain robust?
+
+**Amy Hood:** Azure's 39%-40% growth guidance on substantial scale, coupled with over $600 billion in remaining performance obligation, supports ROI confidence. Microsoft 365 Commercial cloud acceleration and GitHub consumption model adoption demonstrate apps-layer monetization emerging as expected.
+
+**Satya Nadella:** Structural positions in knowledge work, coding, and security with expanding TAMs, combined with user-plus-usage business models, provide confidence. Capacity must align with exponential model capability improvements and usage opportunities.
+
+---
+
+### Gabriela Borges (Goldman Sachs)
+
+**Q:** What Copilot learnings from three-month milestones inform E7 and CoWork strategies?
+
+**Satya Nadella:** Copilot form factors evolved from chat (with reasoning over WorkIQ) to agents (Researcher, Analyst, custom) to edit mode to delegation (CoWork). Weekly engagement reached Outlook levels, indicating daily usage habit.
+
+Intelligence combines multiple models with constantly-updating context (meetings, emails, Teams, SharePoint). Decoupling the harness from models allows customer model diversity. User-plus-usage business model captures expanding value.
+
+---
+
+### Kirk Materne (Evercore ISI)
+
+**Q:** What changes from the revised OpenAI agreement warrant modeling adjustments?
+
+**Satya Nadella:** Partnership changes emphasize IP access (royalty-free through 2032) and mutual customer/supplier relationships. Model diversification reflects evolving customer expectations.
+
+**Amy Hood:** "Revenue share extending through 2030 provides predictability, with IP becoming royalty-free eliminating prior revenue-share obligations to OpenAI."
+
+---
+
+### Rishi Jaluria (RBC Capital Markets)
+
+**Q:** How does E7's seat-based structure align with growing consumption focus? What is the three-to-five-year consumption-versus-seat mix projection?
+
+**Satya Nadella:** "Customers want predictability for budgets and procurement, and seat-based pricing entitles some consumption." Base usage rights bundle into seats; overages flow to pure consumption. Long-term commitments receive appropriate discounting.
+
+Customers evaluate based on token value and outcomes (revenue improvement or efficiency). IT budget reshaping reflects business outcomes and reallocation from other OpEx line items.

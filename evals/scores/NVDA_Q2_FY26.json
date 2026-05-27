@@ -1,0 +1,94 @@
+{
+  "transcript_id": "NVDA_Q2_FY26",
+  "overall_score": 0.84,
+  "criterion_scores": [
+    {
+      "name": "Accuracy",
+      "score": 4,
+      "comment": "Core numbers (revenue $46.7B, +56% YoY DC, $54B guide, networking $7.3B, gaming $4.3B, 1,000 racks/week, $3-4T TAM, $600B CSP, $180B funding) all match transcript. Minor: claims data center revenue grew 56% YoY (transcript says total revenue, but DC also stated +56%). The 'analyst expected ~$46B implied from prior $45B guide' is reasonable inference. No fabricated quotes detected."
+    },
+    {
+      "name": "Grounding",
+      "score": 5,
+      "comment": "Theme evidence quotes map directly to transcript passages. Sentiment rationale cites specific management language ('industrial revolution,' '100x-1,000x,' 'H100s sold out'). Q&A attributions to analysts (Muse, Arya, Moore, Schneider, Arcuri) are accurate."
+    },
+    {
+      "name": "Specificity vs vagueness",
+      "score": 5,
+      "comment": "Themes are distinct and substantive: reasoning AI compute intensity, $3-4T TAM reframe with ~35% NVIDIA share of $50-60B/GW, Spectrum XGS as new disclosure, H20 as guide-excluded optionality. TL;DR captures unique takeaways (guide excludes H20, TAM reframe). Avoids boilerplate."
+    },
+    {
+      "name": "Coverage of important topics",
+      "score": 4,
+      "comment": "Covers all major themes: Blackwell/GB300 ramp, networking, China/H20, ASIC threat, reasoning AI, TAM reframe, demand tightness. Missed the specific $650M H20 shipment to non-China customer and $180M reserve release detail from the must-include facts (transcript provided doesn't explicitly contain these figures, so partially excusable). Gaming covered only in comparison table, not as a theme — acceptable given it's not the most consequential."
+    },
+    {
+      "name": "Analyst comparison quality",
+      "score": 4,
+      "comment": "Good use of specific analyst names and clustering of Q&A topics (visibility, China, ASIC). Inferred expectations are reasonable. Narrative goes beyond 'beat' to explain what analysts cared about and ties CFO/CEO tone alignment. Could be sharper on what Street consensus actually was for Q3 — '$52-53B' is asserted without strong backing."
+    }
+  ],
+  "fact_checks": [
+    {
+      "fact": "Revenue of $46.7B, up 56% YoY, +6% QoQ",
+      "covered": true,
+      "notes": "$46.7B cited in TL;DR and comparison; YoY/QoQ growth implied via DC +56% reference but total revenue YoY% not explicitly stated"
+    },
+    {
+      "fact": "Data center revenue up 56% YoY",
+      "covered": true,
+      "notes": "Cited in comparison table and themes"
+    },
+    {
+      "fact": "Blackwell +17% sequential; GB300 production shipments beginning",
+      "covered": true,
+      "notes": "Explicit in Blackwell/GB300 theme with quote"
+    },
+    {
+      "fact": "Q3 FY26 guidance of $54B ±2%",
+      "covered": true,
+      "notes": "Cited prominently in TL;DR, sentiment, and comparison"
+    },
+    {
+      "fact": "$3-4T AI infrastructure spend by decade-end",
+      "covered": true,
+      "notes": "Dedicated theme; TL;DR mention"
+    },
+    {
+      "fact": "Top 4 hyperscaler CapEx doubling to $600B annually",
+      "covered": true,
+      "notes": "Cited in TAM theme evidence"
+    },
+    {
+      "fact": "China H20: $650M to non-China customer + $180M reserve release; $2-5B Q3 potential",
+      "covered": false,
+      "notes": "Only $2-5B Q3 optionality covered; $650M and $180M specifics not mentioned (also not in provided transcript text)"
+    },
+    {
+      "fact": "Spectrum XGS for gigascale AI factory interconnect",
+      "covered": true,
+      "notes": "Dedicated networking theme with XGS reference"
+    },
+    {
+      "fact": "AI-native startup funding $180B vs $100B prior",
+      "covered": true,
+      "notes": "Cited in demand-tightness theme"
+    },
+    {
+      "fact": "'H100s sold out, H200s sold out'",
+      "covered": true,
+      "notes": "Quoted in sentiment rationale and theme"
+    },
+    {
+      "fact": "Networking record $7.3B (+46% QoQ, +98% YoY)",
+      "covered": true,
+      "notes": "Dedicated theme with exact figures"
+    },
+    {
+      "fact": "Gaming record $4.3B",
+      "covered": true,
+      "notes": "Cited in comparison table"
+    }
+  ],
+  "summary": "Strong, specific, well-grounded analysis that captures the consequential themes (TAM reframe, reasoning AI, H20 optionality, networking emergence, GB300 ramp). Quotes and figures match transcript. Q&A attribution is precise and the clustering framework adds analytical value. Minor weaknesses: missed the granular H20 $650M/$180M reserve details, and Street consensus expectations are asserted without strong backing. Sentiment confidence of 0.88 is defensible given explicit bullish management language."
+}

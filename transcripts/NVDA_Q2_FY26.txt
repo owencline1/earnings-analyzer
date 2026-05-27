@@ -1,0 +1,116 @@
+# NVIDIA Q2 FY2026 Earnings Call
+# Date: August 27, 2025
+# Ticker: NVDA
+# Source: Insider Monkey, fetched 2026-05-27
+# Fidelity: hybrid
+
+# NVIDIA Corporation Q2 2026 Earnings Call Transcript
+
+**Date:** August 27, 2025
+**Ticker:** NASDAQ:NVDA
+**Quarter:** Q2 Fiscal 2026
+
+---
+
+## PREPARED REMARKS
+
+**Toshiya Hari (Conference Operator Introduction & Disclaimer):**
+Welcomed participants and noted the call is being webcast. Provided standard disclaimers regarding forward-looking statements and risk factors, referencing SEC filings.
+
+**Colette Kress (CFO):**
+Reported total revenue of $46.7 billion, exceeding outlook with sequential growth across all platforms. Data center revenue grew 56% year-over-year. Highlighted Blackwell platform reaching record levels with 17% sequential growth and GB300 production shipments beginning.
+
+"We are at the beginning of an industrial revolution that will transform every industry" with projected $3-4 trillion in AI infrastructure spend by decade's end.
+
+Discussed GB200 NBL system widespread adoption and seamless GB300 transition. Factory production converted to support GV300 ramp with "approximately 1,000 racks per week" current output expected to accelerate in Q3.
+
+Noted H20 China licensing developments, stating "we have not shipped any H20 based on those licenses." Projected potential $2-5 billion H20 revenue in Q3 if geopolitical issues resolve.
+
+Gaming revenue reached record $4.3 billion (14% sequential, 49% year-over-year). Networking achieved record $7.3 billion (46% sequential, 98% year-over-year growth).
+
+**Q3 Guidance:** Total revenue expected $54 billion ±2%; gross margins 73.3-73.5% GAAP/non-GAAP ±50bp.
+
+---
+
+## Q&A SESSION
+
+**C.J. Muse (Cantor Fitzgerald):**
+Asked about growth drivers for 2026 given 12-month wafer-to-rack lead times and Rubin on-track for H2 ramp.
+
+**Jensen Huang (CEO Response):**
+Emphasized reasoning/agentic AI as primary growth driver. Noted computation requirements could be "100 times, a thousand times" higher than single-shot models. Described NVLink 72 transition from node-scale to rack-scale computing as "extraordinarily hard" but delivering "orders of magnitude speed up."
+
+Projected scaling into $3-4 trillion opportunity over five years, with top four hyperscaler CapEx doubling to $600 billion annually.
+
+---
+
+**Vivek Arya (Bank of America Securities):**
+Asked about H20 China sustainable pace and ASIC competitive threats.
+
+**Colette Kress (Response):**
+Explained H20 licensing process remains "open" pending geopolitical resolution, with "somewhere in the range of about $2 to $5 billion" potential Q3 shipment.
+
+**Jensen Huang (Response):**
+Distinguished NVIDIA's full-stack approach from ASICs, noting "very few products go into production" among ASIC startups. Emphasized accelerated computing requires "full stack co-design" rather than simple software compilation.
+
+Highlighted NVIDIA's ubiquity across clouds, on-prem, and edge on single programming model, stating "the utility of it is best" with "much longer" lifetime usefulness.
+
+---
+
+**Ben Reitzes (Melius Research):**
+Requested clarification on $3-4 trillion infrastructure spend projection versus prior $1 trillion compute-only estimates and NVIDIA's potential market share.
+
+**Jensen Huang (Response):**
+Confirmed $600 billion annual top-four CSP spend, with five years remaining before decade-end. Noted U.S. represents ~60% of global compute, with AI expected to reflect GDP scale.
+
+Stated NVIDIA represents "35 plus or minus" percent of ~$50-60 billion per gigawatt AI factory cost, emphasizing transition to infrastructure company building six chip types for Rubin platforms.
+
+Reiterated "perf per watt drives directly to revenues" in power-limited data centers.
+
+---
+
+**Joe Moore (Morgan Stanley):**
+Asked about long-term China market prospects and Blackwell licensing importance.
+
+**Jensen Huang (Response):**
+Estimated China market above $50 billion opportunity for NVIDIA this year with potential 50% annual growth. Noted China home to ~50% of world's AI researchers and "vast majority" of leading open-source models.
+
+Advocated for American tech company access, stating H20 approved for non-entity list companies with "many licenses approved." Expressed belief Blackwell China approval is "real possibility," emphasizing importance for American tech leadership.
+
+---
+
+**Aaron Rakers (Wells Fargo):**
+Asked about Spectrum XGS opportunity and data center interconnect sizing.
+
+**Jensen Huang (Response):**
+Described three networking technologies: NVLink for scale-up (reaching 72 on Blackwell), InfiniBand for scale-out, and Spectrum X Ethernet alternatives.
+
+Introduced Spectrum XGS for "gigascale" connecting multiple AI factories. Noted choosing "right networking" can improve efficiency 65% to 85-90%, making "networking free" through "tens of percents" efficiency gains translating to "$1 to $20 billion" value in $50 billion gigawatt facilities.
+
+---
+
+**Stacy Rasgon (Bernstein Research):**
+Asked how to apportion $7 billion Q2-Q3 guidance increase across Blackwell, Hopper, and networking.
+
+**Colette Kress (Response):**
+Stated Blackwell "still going to be the lion's share" of data center growth while supporting both compute and networking revenue. Noted continued Hopper (H100, H200) sales but Blackwell expected to remain primary driver.
+
+---
+
+**Jim Schneider (Goldman Sachs):**
+Asked about Rubin product transition capabilities and performance improvement magnitude versus Blackwell.
+
+**Jensen Huang (Response):**
+Explained annual product cadence enables "cost reduction and maximize revenue generation." Stated Blackwell perf-per-watt for reasoning systems will be "order of magnitude higher than Hopper."
+
+Emphasized customer ability to "maximize your revenues" with energy limitations and improve "gross margins" through better perf-per-dollar. Deferred detailed Rubin details to GTC announcement, stating "Ruben has a lot of great ideas."
+
+---
+
+**Timothy Arcuri (UBS):**
+Asked whether 50% CAGR projection provides reasonable 2026 guidance visibility.
+
+**Jensen Huang (Response):**
+Cited "reasonable forecasts from large customers for next year" with "very significant" projections. Noted AI-native startup funding reached $180 billion this year (versus $100 billion last year) with revenue scaling 10x from $2 billion to $20 billion.
+
+Observed current market demand intensity: "H100s sold out, H200s sold out." Described AI-native startups, enterprise/SaaS, and industrial AI as additional growth sources supporting multi-year significant growth through decade-end.

@@ -1,0 +1,91 @@
+{
+  "ticker": "NVDA",
+  "quarter": "Q1 FY2027",
+  "call_date": "2026-05-20",
+  "tldr": "NVIDIA delivered a blowout quarter with $82B revenue (+85% YoY) and guided Q2 to $91B, as Jensen declared demand has 'gone parabolic' on agentic AI while introducing a new Hyperscale/ACIE segmentation and the Vera CPU as a $20B incremental opportunity.",
+  "sentiment": {
+    "label": "bullish",
+    "confidence": 0.95,
+    "rationale": "Record revenue ($82B, +85% YoY, +20% QoQ), record FCF ($49B), Q2 guide of $91B implying continued acceleration, $145B in supply commitments, Huang's 'demand has gone parabolic' closing remarks, sovereign AI up 80%+ YoY, and confidence that 'every single frontier model company will jump on VeraRubin from the get go.' Only modest offset is exclusion of China data center compute from guidance.\n"
+  },
+  "themes": [
+    {
+      "title": "Demand has gone parabolic on agentic AI",
+      "summary": "Management framed the quarter as an inflection point where agentic AI is creating productive, monetizable token generation, driving demand across both hyperscale and ACIE segments.",
+      "evidence": "'Demand has gone parabolic. The reason is simple. Agentic AI has arrived. AI can now do productive and valuable work. Tokens are now profitable.'"
+    },
+    {
+      "title": "Business resegmentation into Hyperscale vs ACIE",
+      "summary": "NVIDIA restructured its data center reporting into Hyperscale ($38B, +12% QoQ) and ACIE ($37B, +31% QoQ) to reflect the diverging customer base—5-6 hyperscalers vs. hundreds of thousands of enterprise, industrial, and sovereign customers.",
+      "evidence": "'Hyperscale represents 5-6 companies; ACIE encompasses hundreds of thousands of enterprises, industrial facilities, and sovereign clouds.'"
+    },
+    {
+      "title": "Vera CPU as a major new incremental TAM",
+      "summary": "Standalone Vera CPU revenue is projected at $20B for the year against a $200B TAM, positioned as the orchestration backbone for agentic workloads—incremental to, not cannibalistic of, GPU demand.",
+      "evidence": "'The harness runs on CPU; thinking occurs on GPU... Future agentic systems will include billions of agents spawning sub-agents dynamically, each requiring GPU inference when spawned.'"
+    },
+    {
+      "title": "VeraRubin ramp expected to outpace Blackwell among frontier labs",
+      "summary": "Management expressed strong confidence that VeraRubin adoption will be broader and faster than Blackwell, with production shipments starting Q3 and Q4 FY27/Q1 FY28 being 'very big' quarters.",
+      "evidence": "'Every single frontier model company will jump on VeraRubin from the get go.'"
+    },
+    {
+      "title": "LPX/SRAM accelerators dismissed as niche",
+      "summary": "Huang reiterated that custom merchant inference silicon like LPX is throughput- and context-limited, capping its addressable market at 10-20% and reinforcing NVIDIA's full-stack platform advantage.",
+      "evidence": "'LPX will always be...a niche product for some time.'"
+    },
+    {
+      "title": "Sovereign AI and ACIE expansion",
+      "summary": "Sovereign AI revenue grew 80%+ YoY across nearly 40 countries, and partner data centers exceeding 10MW nearly doubled YoY to 80+ sites, validating NVIDIA's positioning as the most 'rentable' platform.",
+      "evidence": "'NVIDIA's architecture is the most rentable of any computing platform in the world—most performant, easiest to assemble, best TCO, most financeable.'"
+    },
+    {
+      "title": "China data center compute excluded from guidance",
+      "summary": "The Q2 $91B guide explicitly excludes China data center compute as no H200 shipments have occurred under current conditions, representing a clean baseline with potential upside.",
+      "evidence": "'Notably, the company excluded China data center compute revenue from guidance, as no H200 shipments have occurred under current circumstances.'"
+    }
+  ],
+  "analyst_comparison": {
+    "headline": "beat",
+    "details": [
+      {
+        "metric": "Total Revenue",
+        "expected": "~$80B (implied by sequential trajectory and analyst focus on $1T Blackwell/Rubin visibility from GTC)",
+        "actual": "$82B (+85% YoY, +20% QoQ)",
+        "delta": "Beat; record $13.5B sequential increase"
+      },
+      {
+        "metric": "Q2 Revenue Guide",
+        "expected": "Continued strong sequential growth",
+        "actual": "$91B ±2%",
+        "delta": "Beat; implies ~11% QoQ acceleration despite excluding China DC compute"
+      },
+      {
+        "metric": "Data Center Revenue",
+        "expected": "Continued hyperscaler-led growth",
+        "actual": "$75B (+92% YoY); ACIE growing faster than Hyperscale (+31% vs +12% QoQ)",
+        "delta": "Beat; ACIE broadening growth narrative beyond hyperscalers"
+      },
+      {
+        "metric": "Gross Margin",
+        "expected": "~74-75% (consistent with prior quarters)",
+        "actual": "GAAP 74.9% / non-GAAP 75%",
+        "delta": "Inline"
+      },
+      {
+        "metric": "Vera CPU / Incremental TAM",
+        "expected": "Analysts (Schneider, Arya) probing for upside beyond $1T Blackwell/Rubin visibility",
+        "actual": "$20B standalone Vera CPU revenue projected against $200B TAM",
+        "delta": "Beat; new disclosed leg of growth"
+      },
+      {
+        "metric": "VeraRubin Ramp",
+        "expected": "Benchmark against GB300 'fastest ramp in company history'",
+        "actual": "Production starts Q3, ramps through Q4 and into FY28; 'hard to say' if faster",
+        "delta": "Inline / slight hedge from CFO but confident commentary from CEO"
+      }
+    ],
+    "narrative": "NVIDIA delivered a clean beat across virtually every dimension that mattered to analysts. Revenue of $82B and a $91B Q2 guide (excluding China DC compute) exceeded the implicit bar set by the $1T Blackwell/Rubin visibility disclosed at GTC. Analyst questions focused on three areas: (1) sustainability of growth vs. hyperscaler CapEx—answered with the ACIE thesis and $3-4T decade-end TAM, (2) competitive threat from custom silicon like LPX—dismissed as niche, and (3) incremental TAM drivers beyond what's already disclosed—answered with the new $20B Vera CPU opportunity. The only soft spot is China DC compute being zeroed from guidance, but this is more geopolitical than demand-driven and arguably represents call-option upside."
+  },
+  "used_memories": []
+}

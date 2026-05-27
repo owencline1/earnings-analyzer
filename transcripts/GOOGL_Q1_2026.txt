@@ -1,0 +1,130 @@
+# Alphabet Q1 2026 Earnings Call
+# Date: April 29, 2026
+# Ticker: GOOGL
+# Source: Motley Fool, fetched 2026-05-27
+
+# Alphabet (GOOGL) Q1 2026 Earnings Call Transcript
+
+**Date:** Wednesday, April 29, 2026
+**Ticker:** GOOGL / GOOG
+**Quarter:** Q1 2026
+
+---
+
+## Prepared Remarks
+
+### Sundar Pichai, Chief Executive Officer
+
+Pichai opened by highlighting exceptional momentum across the business, driven by AI investments and a comprehensive technology stack approach. He noted that search revenue grew 19%, with customers embracing AI features like "AI Mode and AI overviews" and returning to search more frequently.
+
+Cloud growth accelerated significantly, reaching "$20 billion for the first time" with revenue climbing 63%. The cloud backlog nearly doubled to over $460 billion sequentially. Gemini Enterprise demonstrated strong adoption with "40% growth quarter-over-quarter in paid monthly active users."
+
+Subscription services reached a milestone of 350 million paid subscriptions globally, with YouTube and Google One as principal drivers. The company's AI models process "more than 16 billion tokens per minute via direct API," up from 10 billion the previous quarter.
+
+On infrastructure, Pichai detailed the company's custom TPU and CPU offerings, introducing eighth-generation TPUs with specialized capabilities. Gemini 3.1 Pro models continue advancing in reasoning and multimodal understanding, while open models accumulated "over 500 million" downloads.
+
+Regarding product innovation, Personal Intelligence features provide customized responses across Gemini, AI Mode, and Chrome. Maps received "its most significant upgrade in over a decade with Gemini," enabling conversational interactions. The Pixel 10A launched with AI-powered capabilities.
+
+Search improvements included agentic restaurant booking, multimodal search capabilities, and cost reductions—achieving "more than 30%" savings in core AI response costs through hardware and engineering breakthroughs since upgrading to Gemini 3.
+
+For Google Cloud, enterprise AI solutions became the primary growth driver. GenAI model products grew "nearly 800% year-over-year," with new customer acquisition doubling. Deal momentum accelerated, including multiple billion-dollar-plus contracts and $100 million-$1 billion deals doubling year-over-year.
+
+The Wiz acquisition closed in March, integrating cloud security with AI capabilities. New agentic defense tools include threat detection and automated remediation features.
+
+Regarding YouTube, U.S. viewers watched "over 200 million hours of YouTube content daily," with over 10 million channels publishing Shorts. YouTube Music and Premium experienced their "largest quarterly increase in the total number of nontrial subscribers" since Premium's June 2018 launch.
+
+For Other Bets, Waymo expanded to six new cities in 2026, surpassing "500,000 fully autonomous rides per week." Verily completed an external capital raise leading to deconsolidation. GFiber announced a combination with Astound Broadband expected to close in Q4.
+
+### Philipp Schindler, Senior Vice President & Chief Business Officer
+
+Schindler reported Google Services revenues of $90 billion, up 16% year-over-year, driven by search growth and subscription expansion. Search & Other advertising revenue reached "$60 billion for the quarter," up 19%, led by retail and financial services verticals.
+
+YouTube advertising revenue grew 11% to $9.9 billion, driven by direct response and brand contributions. Network advertising declined 4% year-over-year. Subscription and devices revenue increased 19% to $12.4 billion through YouTube subscriptions and Google One growth.
+
+On search innovation, Gemini deployment across ads infrastructure drives improvements in three areas: ads quality, advertiser tools, and monetizing new AI user experiences. AI models now better understand user intent across Search, Discover, and Maps, improving ad relevance by "nearly 10%."
+
+Smart bidding uses Gemini to match user intent to advertiser products more accurately. AI MAX, moved out of beta, delivers improved performance across targeting and creative. Case studies showed results: Hilton captured "1/3 more clicks for 1/5 of the spend," while Etsy achieved "10% search volume uplift."
+
+Direct offers in AI Mode resonate with users. Partners including GAP, L'Oreal, and Chewy participate in pilot programs. Testing new ad formats for retailers allows showcasing merchants selling recommended products.
+
+The Universal Commerce Protocol (UCP), launched in January, gained major partners: Amazon, Meta, Microsoft, Salesforce, and Stripe joined the tech council alongside founding members Shopify, Etsy, Target, Wayfair, and Google. Sephora and Macy's joined early adopters. Ulta Beauty launched agentic e-commerce within AI Mode and Search, enabling "product recommendations, compare options and complete streamlined checkout" directly within these platforms.
+
+YouTube maintained streaming leadership for three consecutive years. Gemini now powers YouTube creator partnerships, a centralized platform within YouTube Studio. Podcast advertising expanded through curation of popular shows by genre.
+
+YouTube Premium Lite launched fully in 23 countries, with plans for over a dozen additional countries in Q2.
+
+### Anat Ashkenazi, Chief Financial Officer
+
+Ashkenazi detailed Q1 results, reporting consolidated revenue of "$109.9 billion, up 22%" or 19% in constant currency, marking the company's "11th consecutive quarter of double-digit revenue growth."
+
+Total cost of revenue reached $41.3 billion, up 14%. Operating income grew 30% to "$39.7 billion" with an operating margin of 36.1%. Net income surged 81% to "$62.6 billion," with earnings per share increasing 82% to "$5.11."
+
+Capital expenditure hit "$35.7 billion," with approximately 60% on servers and 40% on data centers and networking. The Board approved a 5% quarterly dividend increase.
+
+**Google Services:** Revenue $89.6 billion (+16%). Search & Other advertising $60.4 billion (+19%). YouTube advertising $9.9 billion (+11%). Subscription and devices $12.4 billion (+19%). Operating income $40.6 billion (45.3% margin).
+
+**Google Cloud:** Cloud revenues $20 billion (+63%). GenAI products up nearly 800% YoY. Operating income tripled YoY to $6.6 billion, with operating margin expanding from 17.8% to 32.9%. Backlog nearly doubled sequentially to $462 billion, with just over 50% expected to convert within 24 months.
+
+**Other Bets:** Revenue $411 million; operating loss $2.1 billion.
+
+### Outlook
+
+Full-year 2026 CapEx guidance increased to "$180 billion to $190 billion" from "$175 billion to $185 billion." The company faces "unprecedented internal and external demand for AI compute resources." Management expects "2027 CapEx to significantly increase compared to 2026."
+
+---
+
+## Q&A Section
+
+### Brian Nowak, Morgan Stanley
+
+**Q:** Regarding compute constraints and search growth opportunities, what areas of search investment offer the strongest ROIC potential? Additionally, how does Alphabet price third-party TPU sales given the high ROIC of using TPUs for multiyear Google Cloud workloads?
+
+**Sundar Pichai:** Deploying Gemini across both the Gemini app and Search, driving AI overviews and AI Mode. Agentic workflows in search represent massive opportunity. Full stack approach positions us well.
+
+On TPU sales: "We consider opportunities through Google Cloud's framework. Capital markets customers seek TPUs in their data centers. We approach this opportunistically but always through a Google Cloud lens, considering ROIC and economies of scale."
+
+### Doug Anmuth, JPMorgan
+
+**Q:** How does Alphabet think about 2027 CapEx given the massive $462 billion backlog? Additionally, what drives search queries to all-time highs?
+
+**Anat Ashkenazi:** "We've increased CapEx thoughtfully annually to meet internal and external demand. Our ROIC proof points are evident in search growth and cloud performance."
+
+**Philipp Schindler:** Search strength reflects multiple business areas performing well together. Retail, finance, and health verticals contributed significantly. AI's ability to understand intent expands our capacity for longer, complex searches previously difficult to monetize.
+
+### Eric Sheridan, Goldman Sachs
+
+**Q:** How does your vertically optimized AI stack enable capacity building? On UCP, what opportunities emerge for Google Services as agentic commerce scales?
+
+**Sundar Pichai:** "We're genuinely differentiated through our vertically optimized AI stack. We co-develop infrastructure, models, platforms, and applications. Owning frontier models and silicon keeps us ahead. We're the only provider offering a complete vertical stack."
+
+**Philipp Schindler:** Agentic commerce is an early-stage transformational moment. UCP, co-developed with industry leaders, enables agentic experiences across discovery, buying, and post-purchase support.
+
+### Ross Sandler, Barclays
+
+**Q:** As agentic shopping implementation begins, how will AdWords transition from traditional approaches to frictionless workflows?
+
+**Philipp Schindler:** "Our primary focus is user experience. We're carefully designing agentic workflows so users see valuable shopping journey components. Beyond traditional ads, we're exploring numerous ways to improve experiences—apparel try-on tools and Google Lens represent additional opportunities."
+
+### Michael Nathanson, MoffettNathanson
+
+**Q:** How does Alphabet allocate excess capacity across divisions and projects while compute-constrained?
+
+**Sundar Pichai:** "We start with R&D needs for frontier model development—foundational to everything. We employ long-range planning across search, YouTube, and Google Cloud. Cloud shows strong 800% year-over-year GenAI growth. We're compute-constrained; our cloud revenue would be higher if meeting demand."
+
+### Mark Shmulik, AllianceBernstein
+
+**Q:** Beyond query volume growth, are consumers using AI tools to accelerate purchasing journeys?
+
+**Philipp Schindler:** "Think of this as an expansionary search moment. AI fundamentally changes how people search and access information. Queries reach all-time highs. Traditional search evolved through overviews and AI Mode, enabling more complex questions. AI-driven campaigns help SMBs reach unprecedented scale."
+
+### Ron Josey, Citi
+
+**Q:** How are margins expanding in cloud despite a thesis that AI revenues carry lower margins?
+
+**Anat Ashkenazi:** "We're pleased with margin pushes and pulls across the business. Robust revenue growth provides bottom-line leverage. We've optimized organizational efficiency and technical infrastructure productivity. We'll continue pushing for efficiency despite depreciation headwinds from higher CapEx."
+
+### Justin Post, Bank of America
+
+**Q:** Help us understand TPU sales opportunity strategy and pricing. Break down backlog growth between TPUs and cloud.
+
+**Anat Ashkenazi:** "TPU hardware agreements are reflected in the $462 billion cloud backlog, though GCP agreements constitute the majority. Just over half converts to revenue within 24 months. TPU hardware revenues will begin materializing as a small percentage later this year, with the majority realized in 2027."

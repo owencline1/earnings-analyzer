@@ -1,0 +1,32 @@
+[
+  {
+    "run": 1,
+    "transcript": "NVDA_Q1_FY26",
+    "overall_score": 0.88,
+    "fact_coverage": "10/11"
+  },
+  {
+    "run": 2,
+    "transcript": "NVDA_Q2_FY26",
+    "overall_score": 0.84,
+    "fact_coverage": "11/12"
+  },
+  {
+    "run": 3,
+    "transcript": "NVDA_Q3_FY26",
+    "overall_score": 0.84,
+    "fact_coverage": "11/12"
+  },
+  {
+    "run": 4,
+    "transcript": "NVDA_Q4_FY26",
+    "overall_score": 0.84,
+    "fact_coverage": "12/14"
+  },
+  {
+    "run": 5,
+    "transcript": "NVDA_Q1_FY27",
+    "overall_score": 0.84,
+    "fact_coverage": "9/12"
+  }
+]
